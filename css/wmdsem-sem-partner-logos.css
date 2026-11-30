@@ -1,0 +1,145 @@
+.partner-logos-section {
+    background: var(--Gradients-Navy-to-Slate-Blue, linear-gradient(90deg, #001632 0%, var(--colour-Primary-Blue-500, #172F50) 50%, #384D6A 100%));
+    isolation: isolate;
+    overflow: hidden;
+    padding: 60px 0;
+    position: relative;
+}
+
+.partner-logos-section::before {
+    background: url(../images/achievement-bg.png) left top / auto 100% no-repeat;
+    content: "";
+    height: 100%;
+    opacity: 0.95;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+}
+
+.partner-logos-card {
+  align-items: center;
+  background: linear-gradient(108deg, #fff9f7 0%, #d8cfca 100%);
+  border-radius: 14px;
+  display: flex;
+  margin: 0 auto;
+  padding: 60px 68px;
+  width: min(calc(100% - 80px), 1312px);
+}
+
+.partner-logos-grid {
+  align-items: center;
+  display: grid;
+  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, max-content));
+  justify-content: center;
+  width: 100%;
+}
+
+.partner-logos-grid .mev-slider-wrap {
+  margin-top: 0;
+}
+
+.partner-logos-grid .view-display-id-sem_partners_logo_list .view-content {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+}
+
+.partner-logos-grid > .col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partner-logo-link {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.partner-logo {
+  height: auto;
+  max-height: 54px;
+  width: auto;
+}
+
+.partner-logo--aws {
+  width: 128px;
+}
+
+.partner-logo--microsoft {
+  width: 250px;
+}
+
+.partner-logo--databricks {
+  width: 295px;
+}
+
+.partner-logo--google-cloud {
+  width: 300px;
+}
+
+.partner-logo--nvidia {
+  width: 290px;
+}
+
+@media (max-width: 991.98px) {
+  .partner-logos-section {
+    padding: 44px 20px;
+  }
+
+  .partner-logos-grid {
+    display: grid;
+    grid-column-gap: 0;
+    grid-row-gap: 0;
+    grid-template-columns: inherit;
+    height: auto;
+    width: 100%;
+  }
+
+  .partner-logos-grid .view-display-id-sem_partners_logo_list .view-content {
+    display: grid;
+    gap: 40px;
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .partner-logo-link {
+    justify-content: flex-start;
+  }
+
+  .partner-logos-card {
+    border-radius: 14px;
+    min-height: 0;
+    padding: 32px 24px;
+    width: 100%;
+  }
+
+  .partner-logos-grid {
+    row-gap: 52px;
+  }
+
+  .partner-logos-grid > .col {
+    justify-content: flex-start;
+  }
+
+  .partner-logo--aws {
+    width: 168px;
+  }
+
+  .partner-logo--microsoft {
+    width: 290px;
+  }
+
+  .partner-logo--databricks {
+    width: 326px;
+  }
+
+  .partner-logo--google-cloud {
+    width: 345px;
+  }
+
+  .partner-logo--nvidia {
+    width: 325px;
+  }
+}

@@ -1,0 +1,163 @@
+.explore-about-exl-section {
+    padding: 58px 0 56px;
+    background: var(--Gradients-Navy-to-Slate-Blue, linear-gradient(90deg, #001632 0%, var(--colour-Primary-Blue-500, #172F50) 50%, #384D6A 100%));
+}
+
+.explore-about-exl-section .exl-shell {
+    padding-right: 62px;
+    padding-left: 62px;
+}
+
+.explore-about-exl-heading {
+    margin-bottom: 43px;
+}
+
+.explore-about-exl-rule {
+    display: block;
+    width: 112px;
+    height: 3px;
+    margin-bottom: 22px;
+    background: #ff4b0b;
+}
+
+.explore-about-exl-heading h2 {
+    margin: 0;
+    color: var(--exl-white);
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 38px;
+    text-transform: uppercase;
+}
+
+.explore-about-exl-title-accent {
+    color: #ff4b0b;
+}
+
+.explore-about-exl-card {
+    min-height: 207px;
+    height: 100%;
+    padding: 27px 24px 24px;
+    border-radius: 14px;
+    background: rgba(56, 77, 106, 0.20);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.15), 0 8px 32px rgba(0, 0, 0, 0.15);
+	display: flex;
+    flex-direction: column;
+}
+
+.explore-about-exl-icon {
+    display: block;
+    max-height: 34px;
+    margin-bottom: 12px;
+	align-self: flex-start;
+}
+
+.partner-icon-mobile {
+    display: none;
+}
+
+.explore-about-exl-card h3 {
+    margin: 0 0 12px;
+    color: var(--exl-white);
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 32px;
+}
+
+.explore-about-exl-card p {
+    max-width: 280px;
+    margin: 0;
+    color: var(--exl-white);
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 18px;
+}
+
+.explore-about-exl-grid.row>* {
+    margin-top: 20px;
+}
+
+@media (max-width: 1199.98px) {
+    .explore-about-exl-card {
+        min-height: 210px;
+    }
+
+    .explore-about-exl-card h3 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .explore-about-exl-section {
+        padding: 44px 0;
+    }
+
+    .explore-about-exl-section .exl-shell {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .explore-about-exl-heading {
+        margin-bottom: 31px;
+    }
+
+    .explore-about-exl-rule {
+        width: 66px;
+        height: 2px;
+        margin-bottom: 18px;
+    }
+
+    .explore-about-exl-heading h2 {
+        max-width: 360px;
+        font-size: 32px;
+        line-height: 34px;
+    }
+
+    .explore-about-exl-grid {
+        --bs-gutter-y: 11px;
+    }
+
+    .explore-about-exl-card {
+        min-height: 165px;
+        padding: 20px 16px 18px;
+        border-radius: 14px;
+    }
+
+    .explore-about-exl-icon {
+        max-width: 24px;
+        max-height: 26px;
+        margin-bottom: 8px;
+    }
+
+    .partner-icon-desktop {
+        display: none;
+    }
+
+    .partner-icon-mobile {
+        display: block;
+    }
+
+    .explore-about-exl-card h3 {
+        max-width: 310px;
+        margin-bottom: 7px;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 28px;
+        text-transform: uppercase;
+    }
+
+    .explore-about-exl-card p {
+        max-width: 320px;
+        font-size: 14px;
+        line-height: 18px;
+    }
+}
+
+.explore-about-exl-section .explore-about-exl-card p:has(> a.exl-wm-cta-link) {
+    margin-top: auto;
+    margin-bottom: 0 !important;
+    min-height: auto !important;
+}
+.explore-about-exl-section .exl-wm-cta-link .arrow {
+    position: relative;
+    top: -2px;
+}

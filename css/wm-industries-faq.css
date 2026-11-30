@@ -1,0 +1,483 @@
+:root {
+  --industries-ink: #172f50;
+  --industries-orange: #fb4e0b;
+  --industries-paper: #fef7f4;
+  --industries-sand: #d9cfc8;
+  --industries-navy: #001632;
+}
+
+.exl-industries-figma {
+  overflow: hidden;
+  padding: 72px 0;
+  background: linear-gradient(100deg, var(--industries-paper) 0%, var(--industries-sand) 100%);
+}
+
+.industries-figma-shell {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 54px;
+  max-width: 1320px;
+}
+
+.industries-figma-title {
+  margin: 0 0 54px;
+  color: var(--industries-orange);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: .96;
+  text-transform: uppercase;
+}
+
+.industries-figma-title span {
+  color: var(--industries-ink);
+}
+
+.industries-figma-tabs {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.industries-figma-tab {
+  width: max-content;
+  min-width: 160px;
+  border: 1px solid var(--industries-ink);
+  border-radius: 999px;
+  padding: 10px 18px;
+  background: transparent;
+  color: var(--industries-ink);
+  font-size: 14px;
+  line-height: 18px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.industries-figma-tab.active {
+  border-color: var(--industries-orange);
+  background: linear-gradient(90deg, #f74d0c, #ffa82b);
+  color: #fff;
+  font-weight: 700;
+}
+
+.industries-figma-panel {
+  display: none;
+  min-height: 440px;
+  align-items: center;
+  gap: 34px;
+}
+
+.industries-figma-panel.active {
+  display: flex;
+}
+
+.industries-figma-copy {
+  flex: 1 1 42%;
+  color: var(--industries-ink);
+}
+
+.industries-figma-copy h3,
+.industries-figma-copy h4 {
+  margin: 0 0 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.industries-figma-copy h3 { font-size: 28px; }
+.industries-figma-copy h4 { margin-top: 28px; font-size: 28px; }
+.industries-figma-copy p { margin: 0; font-size: 16px; line-height: 1.35; }
+
+.industries-figma-link {
+  display: inline-flex;
+  gap: 8px;
+  margin-top: 28px;
+  color: var(--industries-orange);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.industries-figma-card {
+  position: relative;
+  flex: 1 1 58%;
+  min-height: 380px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--industries-navy);
+}
+
+.industries-figma-card img {
+  width: 58%;
+  height: 100%;
+  margin-left: auto;
+  object-fit: cover;
+}
+
+.industries-figma-card-copy {
+  position: absolute;
+  inset: auto 52% 0 0;
+  padding: 28px;
+  color: #fff;
+}
+
+.industries-figma-card-copy small {
+  display: block;
+  margin-bottom: 18px;
+  color: #d9cfc8;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.industries-figma-card-copy h3 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1.12;
+}
+
+.industries-figma-mobile { display: none; }
+
+@media (max-width: 991.98px) {
+  .exl-industries-figma { padding: 48px 0 0; }
+  .industries-figma-shell { display: block; padding: 0 20px; }
+  .industries-figma-desktop { display: none; }
+  .industries-figma-mobile { display: block; }
+  .industries-figma-title { margin-bottom: 28px; font-size: 32px; line-height: 1; }
+  .industries-figma-mobile .accordion { --bs-accordion-bg: transparent; --bs-accordion-border-color: #172f50; --bs-accordion-border-radius: 0; --bs-accordion-inner-border-radius: 0; }
+  .industries-figma-mobile .accordion-item { border-width: 1px 0 0; background: transparent; }
+  .industries-figma-mobile .accordion-item:last-child { border-bottom-width: 1px; }
+  .industries-figma-mobile .accordion-button { padding: 19px 0; background: transparent; box-shadow: none; color: var(--industries-ink); font-size: 18px; font-weight: 700; line-height: 1.2; text-transform: uppercase; }
+  .industries-figma-mobile .accordion-button:not(.collapsed) { color: var(--industries-orange); }
+  .industries-figma-mobile .accordion-button::after { background-size: 14px; }
+  .industries-figma-mobile .accordion-body { padding: 0 0 28px; }
+  .industries-figma-panel { display: block; min-height: 0; }
+  .industries-figma-copy h3 { font-size: 24px; }
+  .industries-figma-copy h4 { font-size: 24px; }
+  .industries-figma-card { min-height: 300px; margin-top: 28px; }
+  .industries-figma-card-copy { padding: 20px; }
+  .industries-figma-card-copy h3 { font-size: 24px; }
+}
+
+@media (max-width: 575.98px) {
+  .industries-figma-shell { padding: 0 16px; }
+  .industries-figma-title { font-size: 29px; }
+  .industries-figma-card { min-height: 260px; }
+}
+
+/* Figma accordion inserted below the hero */
+.exl-figma-accordion {
+  padding: 72px 0;
+  background: linear-gradient(100deg, #fef7f4 0%, #d9cfc8 100%);
+}
+
+.figma-accordion-title {
+  max-width: 420px;
+  margin: 0 0 42px;
+  color: #172f50;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: .98;
+  text-transform: uppercase;
+}
+
+.figma-accordion-title span { color: #fb4e0b; }
+
+.exl-figma-accordion .accordion {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-border-color: #172f50;
+  --bs-accordion-border-radius: 0;
+  --bs-accordion-inner-border-radius: 0;
+  --bs-accordion-btn-focus-box-shadow: none;
+  --bs-accordion-active-bg: transparent;
+  --bs-accordion-active-color: #fb4e0b;
+}
+
+.accordion-header {
+  /* background: var(--colour-bg-page, #FEF7F4);
+  border-bottom: 0.12px solid var(--Glass-Frame-Stroke-Grad, #898989);
+  border-left: 0.12px solid var(--Glass-Frame-Stroke-Grad, #898989);
+  border-radius: 14px;
+  border-right: 0.12px solid var(--Glass-Frame-Stroke-Grad, #898989); */
+  width: 100%;
+}
+
+.exl-figma-accordion .accordion-item { background: transparent; }
+.exl-figma-accordion .accordion-header { margin: 0; }
+.exl-figma-accordion .accordion-button {
+  padding: 20px 0;
+  background: transparent;
+  box-shadow: none;
+  color: #172f50;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.exl-figma-accordion .accordion-button:not(.collapsed) { color: #fb4e0b; }
+.exl-figma-accordion .accordion-button::after { background-size: 15px; }
+.exl-figma-accordion .accordion-body { padding: 18px 0 34px; }
+
+.exl-figma-accordion .accordion-body > * {
+  min-width: 0;
+}
+
+.exl-figma-accordion .accordion-body {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(300px, 1.2fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.figma-accordion-copy { color: #172f50; }
+.figma-accordion-copy p { margin: 0 0 18px; font-size: 16px; line-height: 1.35; }
+.figma-accordion-copy .figma-accordion-kicker { margin-top: 8px; font-size: 28px; font-weight: 700; line-height: 1; }
+.figma-accordion-link { display: inline-flex; gap: 8px; margin-top: 12px; color: #fb4e0b; font-size: 13px; font-weight: 700; text-transform: uppercase; }
+.figma-accordion-link:hover { color: #c13a08; }
+
+.figma-accordion-card { position: relative; min-height: 340px; overflow: hidden; border-radius: 14px; background: #001632; }
+.figma-accordion-card img { width: 58%; height: 100%; margin-left: auto; object-fit: cover; }
+.figma-accordion-card > div { position: absolute; inset: auto 52% 0 0; padding: 28px; color: #fff; }
+.figma-accordion-card small { display: block; margin-bottom: 16px; color: #d9cfc8; font-weight: 700; text-transform: uppercase; }
+.figma-accordion-card h3 { margin: 0; font-size: 28px; font-weight: 300; line-height: 1.12; }
+
+@media (max-width: 767.98px) {
+  .exl-figma-accordion { padding: 48px 0 0; }
+  .figma-accordion-title { margin-bottom: 28px; font-size: 30px; }
+  .exl-figma-accordion .accordion-button { padding: 18px 0; font-size: 18px; }
+  .exl-figma-accordion .accordion-body { display: block; padding: 4px 0 28px; }
+  .figma-accordion-copy .figma-accordion-kicker { font-size: 24px; }
+  .figma-accordion-card { min-height: 260px; margin-top: 28px; }
+  .figma-accordion-card > div { padding: 20px; }
+  .figma-accordion-card h3 { font-size: 24px; }
+}
+
+.exl-faq-figma {
+  padding: 52px 0 50px;
+  background: linear-gradient(108deg, #fffaf8 0%, #ded9d9 47%, #8e9aaa 100%);
+}
+
+.exl-faq-shell {
+  display: grid;
+  grid-template-columns: 364px minmax(0, 1fr);
+  gap: 34px;
+  max-width: 1440px;
+  padding: 0 68px;
+  align-items: flex-start;
+}
+
+.exl-faq-heading-mark {
+  width: 100px;
+  height: 4px;
+  margin: 0 0 25px;
+  background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+}
+
+.mobile-show {
+  display: none !important;
+}
+
+.exl-faq-aside {
+  height: 100%;
+}
+
+.exl-faq-aside > h2 {
+  margin: 0 0 67px;
+  color: #001632;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: .94;
+  text-transform: uppercase;
+  margin-bottom: 0;
+}
+
+.exl-faq-aside > h2 span,
+.exl-faq-contact h3 span { color: #fb4e0b; }
+
+.exl-faq-contact {
+  position: relative;
+  height: 590px;
+  overflow: hidden;
+  border-radius: 15px;
+  margin-top: 70px;
+}
+
+.exl-faq-contact::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  /* background: linear-gradient(180deg, rgba(22, 49, 82, .96) 0%, rgba(22, 49, 82, .72) 32%, rgba(22, 49, 82, .08) 71%); */
+  background: linear-gradient(159.64deg, #384D6A 25.96%, rgba(0, 22, 50, 0) 79.16%);
+
+}
+
+.exl-faq-contact > img {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.exl-faq-contact-copy {
+  color: var(--exl-white);
+  padding: 32px;
+  position: relative;
+  z-index: 1;
+  height: 100%;
+}
+
+.exl-faq-contact h3 {
+  margin: 0 0 8px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: .93;
+  text-transform: uppercase;
+}
+
+.exl-faq-contact p {
+  color: #cccccc;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 22px;
+  margin: 0 0 21px;
+}
+
+.exl-faq-contact-button {
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid #FEF7F4;
+  color: #FEF7F4;
+  display: inline-flex;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 18px;
+  min-height: 34px;
+  padding: 0 24px;
+  text-transform: uppercase;
+}
+
+.exl-faq-contact-button:hover {
+  background: #fb4e0b;
+  color: var(--exl-white);
+  border: 0;
+}
+
+.exl-faq-accordion {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-border-width: 0;
+  --bs-accordion-border-radius: 13px;
+  --bs-accordion-inner-border-radius: 13px;
+  --bs-accordion-btn-focus-box-shadow: none;
+  display: grid;
+  gap: 24px;
+  padding-top: 0;
+}
+
+.exl-faq-accordion .accordion-item {
+  overflow: hidden;
+  border: 0;
+  border-radius: 14px;
+  background: var(--exl-white);
+}
+
+.exl-faq-accordion .accordion-button {
+  box-shadow: none;
+  color: var(--exl-black);
+  font-size: 20px;
+  font-weight: 400;
+  height: 80px;
+  line-height: 24px;
+  padding: 0 32px;
+  background: #FEF7F4;
+  border: 0;
+}
+
+.exl-faq-accordion .accordion-button::after {
+  background-image: none;
+}
+
+.exl-faq-accordion .accordion-button[aria-expanded="false"]::after {
+  border-right: 2px solid #fb4e0b;
+  border-bottom: 2px solid #fb4e0b;
+  transform: rotate(45deg);
+}
+
+.exl-faq-accordion .accordion-button[aria-expanded="true"]::after {
+  content: '';
+  border-right: 2px solid #111111;
+  border-bottom: 2px solid #111111;
+  transform: rotate(225deg);
+}
+
+.exl-faq-accordion .accordion-button[aria-expanded="true"] {
+  background: transparent;
+  border: 0;
+}
+
+.exl-faq-accordion .accordion-body {
+  color: #434A56;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 22px;
+  padding: 0 32px 24px;
+}
+
+.exl-faq-aside h2 {
+    font-size: 44px;
+    line-height: 38px;
+    font-weight: 700;
+    color: #172F50;
+    text-transform: uppercase;
+}
+
+.accordion-item h3.accordi-on-header { 
+     margin-bottom: 0;
+}
+
+@media (min-width: 1200px) and (max-width: 1800px) {
+  .exl-faq-aside h2 {
+    font-size: 40px !important;
+  }
+}
+
+
+@media (max-width: 767.98px) {
+  .exl-faq-figma { padding: 40px 0; }
+  .exl-faq-shell {
+    display: flex;
+    padding: 0 16px;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .exl-faq-aside > h2 { margin-bottom: 30px; font-size: 30px;}
+  .exl-faq-aside h2 { 
+    margin-bottom: 0 !important;
+    font-size: 36px;
+    width: 80%;
+  }
+  .exl-faq-contact { 
+    height: 400px;
+    margin-top: 0;
+  }
+  .exl-faq-accordion { gap: 12px; }
+  .exl-faq-accordion .accordion-button { padding: 20px 16px; font-size: 20px; font-weight: 400; gap: 16px; height: auto; }
+  .exl-faq-accordion .accordion-body { padding: 0 20px 18px; }
+  .mobile-show {
+    display: flex !important;
+  }
+  .mobile-hide {
+    display: none !important;
+  }
+  .exl-faq-contact p {
+    font-size: 16px;
+    line-height: 16px;
+  }
+  .exl-faq-contact-button {
+    font-size: 14px;
+  }
+}
+
+

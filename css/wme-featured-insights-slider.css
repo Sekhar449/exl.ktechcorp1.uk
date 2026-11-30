@@ -1,0 +1,306 @@
+/* featured explore carousel section section css - start */
+    .wm-featured-explore {
+      --fe-image-size: 130px;
+      padding: 60px 0;
+      background: linear-gradient(90deg, #FEF7F4 0.01%, #D9CFC8 99.96%);
+      font-family: "Yantramanav";
+    }
+
+    .wm-featured-explore__header {
+      margin-bottom: 30px
+    }
+
+    .wm-featured-explore__rule {
+      width: 115px;
+      height: 4px;
+      margin-bottom: 24px;
+      background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+    }
+
+    .wm-featured-explore__title {
+      margin: 0;
+      color: #172F50;
+      font-size: 44px;
+      font-weight: 700;
+      line-height: 38px;
+      text-transform: uppercase;
+    }
+
+    .wm-featured-explore__description {
+      max-width: 720px;
+      margin: 20px 0 0;
+      color: #384D6A;
+      font-size: 20px;
+      font-weight: 300;
+      line-height: 22px;
+    }
+
+    .wm-featured-explore__carousel {
+      position: relative;
+      isolation: isolate;      
+    }
+
+    .wm-featured-explore .carousel-inner {
+      overflow: hidden;
+      contain: layout paint;
+      transform: translateZ(0);
+      backface-visibility: hidden;
+    }
+
+    /* Smoothness fix: keep active/incoming slides compositor-backed and prevent Bootstrap's display swap from flashing painted content. */
+    .wm-featured-explore .carousel-item {
+      transition: transform .62s cubic-bezier(.22, .61, .36, 1);
+      transform: translate3d(0, 0, 0);
+      backface-visibility: hidden;
+      perspective: 1000px;
+      will-change: transform;
+      contain: layout paint style;
+    }
+
+    .wm-featured-explore .carousel-item.active,
+    .wm-featured-explore .carousel-item-next,
+    .wm-featured-explore .carousel-item-prev {
+      display: block;
+      visibility: visible;
+    }
+
+    .wm-featured-explore .carousel-item-next:not(.carousel-item-start),
+    .wm-featured-explore .active.carousel-item-end {
+      transform: translate3d(100%, 0, 0);
+    }
+
+    .wm-featured-explore .carousel-item-prev:not(.carousel-item-end),
+    .wm-featured-explore .active.carousel-item-start {
+      transform: translate3d(-100%, 0, 0);
+    }
+
+    .wm-featured-explore .carousel-item-next.carousel-item-start,
+    .wm-featured-explore .carousel-item-prev.carousel-item-end {
+      transform: translate3d(0, 0, 0);
+    }
+
+    .wm-featured-explore__cards {
+      --bs-gutter-x: 2.5rem;
+      --bs-gutter-y: 1.5rem;
+    }
+
+    .wm-featured-explore__card {
+      display: flex;
+      height: 100%;
+      min-width: 0;
+      gap: 16px;
+      padding: 10px;
+      border-radius: 16px;
+      background: transparent;
+      transition: transform .22s ease, box-shadow .22s ease, background-color .22s ease;
+      transform: translateZ(0);
+    }
+
+    .wm-featured-explore__image {
+      flex: 0 0 var(--fe-image-size);
+      width: var(--fe-image-size);
+      height: var(--fe-image-size);
+      border-radius: 14px;
+      object-fit: cover;
+      background: #FB4E0B;
+      display: block;
+      aspect-ratio: 1/1;
+      transform: translateZ(0);
+      backface-visibility: hidden;
+    }
+
+    .wm-featured-explore__content {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      align-items: flex-start;
+      padding-top: 8px;
+    }
+
+    .wm-featured-explore__card-title {
+      margin: 0 0 5px;
+      color: #172F50;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 22px;
+    }
+
+    .wm-featured-explore__card-text {
+      margin: 0 0 13px;
+      color: #172F50;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 20px; 
+      letter-spacing: -0.25px;
+    }
+
+    .wm-featured-explore__link {
+      display: inline-flex;
+      align-items: center;
+      margin-top: auto;
+      color: #FB4E0B;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.14px;
+      text-decoration: none;
+    }
+
+    .wm-featured-explore__link::after {
+      width: 0;
+      height: 0;
+      margin-left: 5px;
+      border-top: 7px solid transparent;
+      border-bottom: 7px solid transparent;
+      border-left: 4px solid #FB4E0B;
+      content: "";
+      transition: transform 0.3s ease;
+    }
+
+    .wm-featured-explore__link:hover {
+      color: #000;
+    }
+    .wm-featured-explore__link:hover::after {
+      transform: translateX(3px);
+    }
+
+    .wm-featured-explore__controls {
+      position: absolute;
+      z-index: 4;
+      top: -78px;
+      right: 0;
+      display: flex;
+      gap: 18px;
+    }
+
+    .wm-featured-explore__control {
+      position: static;
+      width: 24px;
+      height: 24px;
+      border: 0;
+      border-radius: 50%;
+      color: #172F50;
+      background: transparent;
+      opacity: 1;
+    }
+
+    .wm-featured-explore__control svg {
+      display: block;
+      width: 24px;
+      height: 24px;
+    }
+
+    .wm-featured-explore__control:hover {
+      color: #FB4E0B;
+    }
+
+    .wm-featured-explore__indicators {
+      position: static;
+      justify-content: flex-start;
+      gap: 12px;
+      margin: 29px 10px 0;
+      display: none;
+    }
+
+    .wm-featured-explore__indicators [data-bs-target] {
+      width: 28px;
+      height: 2px;
+      margin: 0;
+      border: 0;
+      background-color: #384D6A;
+      opacity: .85;
+    }
+
+    .wm-featured-explore__indicators .active {
+      background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+      opacity: 1;
+    }
+
+    .wm-featured-explore__status {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media(max-width:991.98px) {
+      .wm-featured-explore {
+        padding: 44px 0 44px;
+      }
+
+      .wm-featured-explore__header {
+        margin-bottom: 23px;
+      }
+
+      .wm-featured-explore__rule {
+        width: 118px;
+        margin-bottom: 24px;
+      }
+
+      .wm-featured-explore__title {
+        max-width: 340px;
+        font-size: 36px;
+        line-height: 30px;
+      }
+
+      .wm-featured-explore__description {
+        max-width: 360px;
+        margin-top: 14px;
+        font-size: 16px;
+        line-height: 16px;
+      }
+      .wm-featured-explore__carousel {
+          margin: 0;
+      }
+      .wm-featured-explore__cards {
+        --bs-gutter-y: .6rem;
+      }
+
+      .wm-featured-explore__controls {
+        display: none;
+      }
+
+      .wm-featured-explore__card {
+        gap: 16px;
+        padding: 9px 0;
+        border-radius: 14px;
+      }
+
+      .wm-featured-explore__card:hover {
+        transform: none;
+        box-shadow: none;
+        background: transparent;
+      }
+
+      .wm-featured-explore__image {
+        --fe-image-size: 118px;
+        border-radius: 14px;
+      }
+
+      .wm-featured-explore__content {
+        padding-top: 8px;
+      }
+
+      .wm-featured-explore__card-title {
+        margin-bottom: 6px;
+        font-size: 20px;
+        line-height: 22px;
+      }
+
+      .wm-featured-explore__card-text {
+        margin-bottom: 8px;
+        font-size: 16px;
+        line-height: 20px;
+      }
+
+      .wm-featured-explore__indicators {
+        margin: 23px 0 0;
+        display: flex;
+        padding: 0 !important;
+      }
+    }
+  /*  featured explore carousel section css - end */

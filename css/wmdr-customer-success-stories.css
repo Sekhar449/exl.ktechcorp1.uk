@@ -1,0 +1,140 @@
+.customer-stories-section {
+    --stories-orange: var(--exl-primary, #fb4e0b);
+    position: relative;
+    isolation: isolate;
+    padding: 60px 0;
+    overflow: hidden;
+    background: #001632;
+    color: #fff;
+}
+
+.customer-stories-pattern { position: absolute; z-index: -2; left: -930px; top: -772px; max-width: none; pointer-events: none; }
+.customer-stories-section::before,
+.customer-stories-section::after { content: ""; position: absolute; z-index: -1; pointer-events: none; width: 917px; height: 559.432px; opacity: .6; mix-blend-mode: lighten; background: url("../images/partner-light-trail.png") center / cover; }
+.customer-stories-section::before { left: -289px; top: -200px; transform: rotate(90deg); }
+.customer-stories-section::after { right: -360px; bottom: -207px; transform: rotate(-112.5deg); }
+.customer-stories-shell { max-width: 1440px; padding: 0 64px; }
+.customer-stories-heading { margin: 0 0 48px; text-align: center; font-size: 44px; line-height: 38px; font-weight: 700; text-transform: uppercase; }
+.customer-stories-heading span { color: var(--stories-orange); }
+.customer-stories-swiper { height: 462px; overflow: visible !important; }
+@media screen and (min-width: 1800px) {
+    .customer-stories-swiper { overflow: hidden !important; }
+}
+.customer-stories-swiper .swiper-wrapper { align-items: center; }
+.customer-story.swiper-slide { width: 310px; height: 462px; }
+.customer-story-card { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 14px; background: #000; transform: translateX(var(--story-offset, 0px)) scale(var(--story-scale, 1)); transform-origin: center; }
+.customer-story-photo { position: absolute; max-width: none; }
+.customer-story-nvidia .customer-story-photo { width: 218.7%; height: 118.18%; left: -15.515%; top: -12.174%; object-fit: fill; }
+.customer-story-amazon .customer-story-photo { width: 207.42%; height: 118.18%; left: -46.13%; top: -9.09%; object-fit: cover; }
+.customer-story-databricks .customer-story-photo { width: 191.14%; height: 103.316%; left: -84.45%; top: -3.14%; object-fit: fill; }
+.customer-story-google .customer-story-photo { width: 207.42%; height: 118.18%; left: -46.13%; top: -9.09%; object-fit: fill; }
+.customer-story-microsoft .customer-story-photo { width: 207.42%; height: 118.18%; left: -46.13%; top: -9.09%; object-fit: cover; filter: brightness(.6); }
+.customer-story-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 36.8%, rgba(0, 0, 0, .54) 55.6%, #000 80.4%); pointer-events: none; }
+.swiper-slide-active .customer-story-card::after { background: linear-gradient(186deg, transparent 41.225%, #000 62.682%); }
+.customer-story-content { position: absolute; z-index: 1; left: 32px; right: 32px; bottom: 40px; }
+.customer-story-title-row { display: flex; align-items: flex-end; justify-content: space-between; }
+.customer-story-title-row > div { min-width: 0; }
+.customer-story-logo { position: relative; width: 40px; height: 40px; margin-bottom: 12px; }
+.customer-story-logo img { position: relative; width: 100%; max-width: none; transform: scale(1); transform-origin: left top; }
+.customer-story h3 { margin: 0; font-size: 28px; line-height: 30px; font-weight: 700; white-space: nowrap; }
+.customer-story-title-row > a { display: flex; flex-shrink: 0; align-items: center; justify-content: center; }
+.customer-story-title-row > a img { max-width: none; }
+.customer-story-content > p { display: none; max-width: 230px; margin: 16px 0 0; color: #b8c5cd; font-size: 16px; line-height: 21px; }
+.swiper-slide-active .customer-story-content > p { display: block; }
+.customer-stories-controls { display: flex; align-items: center; gap: 54px; margin-top: 48px; height: 24px; }
+.customer-stories-pagination { display: flex; align-items: center; gap: 15px; flex: 0 1 805px; }
+.customer-stories-pagination button { position: relative; display: block; flex: 1; min-width: 0; height: 24px; padding: 0; border: 0; border-radius: 0; background: transparent; }
+.customer-stories-pagination button::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: #384D6A; }
+.customer-stories-pagination button[aria-current="true"]::after { background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);}
+.customer-stories-navigation { gap: 12px; flex-shrink: 0; }
+.customer-stories-navigation button { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: transparent; }
+.customer-stories-prev img { transform: scaleX(-1); }
+.customer-stories-all-link { align-items: center; margin-left: auto; flex-shrink: 0; color: var(--stories-orange); font-size: 16px; line-height: 18px; font-weight: 500; text-transform: uppercase; text-decoration: underline; text-underline-offset: 2px; }
+.customer-stories-all-link:hover { color: var(--stories-orange); }
+.customer-stories-section a:focus-visible,
+.customer-stories-section button:focus-visible { outline: 2px solid var(--stories-orange); outline-offset: 4px; }
+
+@media screen and (min-width: 1199px) and (max-width: 1439px) {
+    .customer-story.swiper-slide { width: 280px; height: 380px; }
+}
+
+@media (min-width: 992px) and (max-width: 1279.98px) {
+    .customer-stories-shell { padding: 0 32px; }
+    .customer-stories-controls { gap: 24px; }
+}
+
+@media (max-width: 991.98px) {
+    .customer-stories-section { padding: 44px 0; background: linear-gradient(90deg, #001632, #172f50 50%, #384d6a); }
+    .customer-stories-shell { max-width: 600px; padding: 0 20px; }
+    .customer-stories-heading { margin-bottom: 40px; font-size: 36px; line-height: 30px; }
+    .customer-stories-swiper, .customer-story.swiper-slide { height: 357.677px; }
+    .customer-story.swiper-slide { width: 240px; }
+    .customer-story-content { left: 24.774px; right: 24.774px; bottom: 30.968px; }
+    .customer-story h3 { font-size: 20px; line-height: 22px; }
+    .customer-story-content > p { font-size: 15.5px; }
+    .customer-story-logo { margin-bottom: 8px; }
+    .customer-story:not(.swiper-slide-active) .customer-story-logo { width: 30.968px; height: 30.968px; margin-bottom: 6.193px; }
+    .customer-story:not(.swiper-slide-active) .customer-story-logo img { transform: scale(calc(var(--story-logo-scale, 1) * .77419)); }
+    .customer-story:not(.swiper-slide-active) h3 { font-size: 15.484px; line-height: 17.033px; }
+    .swiper-slide-active .customer-story-card::after { background: linear-gradient(186deg, transparent 32.997%, #000 65.36%); }
+    .customer-story-databricks .customer-story-photo { width: 206.57%; height: 111.7%; left: -100.16%; top: -3.24%; }
+    .customer-stories-controls { justify-content: center; height: 0; margin-top: 32px; }
+    .customer-stories-pagination { flex: 0 0 188px; gap: 12px; }
+    .customer-stories-section::before, .customer-stories-section::after { width: 393px; height: 240px; }
+    .customer-stories-section::before { left: -140px; top: -90px; transform: rotate(72.01deg); }
+    .customer-stories-section::after { right: -145px; bottom: -120px; transform: rotate(-119.34deg); }
+}
+
+@media (max-width: 374.98px) {
+    .customer-stories-heading { font-size: 32px; }
+}
+
+.heading_summary {
+    font-size: 32px;
+    margin: 24px 0 0;
+    text-transform: capitalize;
+}
+
+.exl-career-navigation {
+    margin-left: auto;
+}
+
+/* Share Section */
+.share-section {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 80px 0 0 0;
+}
+
+.share-section__title {
+  color: #D9CFC8;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 22px;
+  text-transform: uppercase;
+}
+
+.share-section__link {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #384D6A;
+  transition: background-color 0.3s ease;
+}
+
+.share-section__link:hover,
+.share-section__link:focus-visible {
+  background-color: #FB4E0B;
+}
+
+.share-section__link img {
+  width: auto;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.share-section__link:hover img,
+.share-section__link:focus-visible img {
+  transform: scale(1.05);
+}

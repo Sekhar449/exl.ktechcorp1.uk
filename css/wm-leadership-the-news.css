@@ -1,0 +1,224 @@
+.news-section {
+    background: linear-gradient(96deg, #FEF7F4 -40.69%, #D9CFC8 97.89%);
+    color: #172f50;
+    padding: 60px 0;
+}
+
+.news-section .news-shell {
+    margin: 0 auto;
+    max-width: 1440px;
+    padding: 0 68px;
+}
+
+.news-heading {
+    margin-bottom: 38px;
+}
+
+.news-heading-accent {
+    background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+    display: block;
+    height: 4px;
+    margin-bottom: 24px;
+    width: 115px;
+}
+
+.news-heading h2 {
+    color: #172F50;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 0;
+}
+
+.news-heading h2 span {
+    color: #FB4E0B;
+}
+
+.news-grid-wrap {
+    position: relative;
+}
+
+.news-grid {
+    align-items: stretch;
+    display: grid;
+    gap: 26px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.news-card {
+    background: var(--exl-white);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.news-card:hover .news-card-image {
+    transform: scale(1.05);
+}
+
+.news-card-image {
+    aspect-ratio: 1.97 / 1;
+    display: block;
+    height: 212px;
+    object-fit: cover;
+    transition: transform 1s ease;
+    width: 100%;
+}
+
+.news-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px 32px 32px 32px;
+}
+
+.news-card-categories {
+    align-items: center;
+    color: #FB4E0B;
+    display: flex;
+    font-size: 16px;
+    font-weight: 700;
+    gap: 10px;
+    line-height: 18px;
+    margin: 0 0 20px;
+}
+
+.news-category-divider {
+    background: #B8C5CD;
+    height: 16px;
+    width: 1px;
+}
+
+.news-card h3 {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    color: #001632;
+    display: -webkit-box;
+    font-size: 20px;
+    font-weight: 500;
+    line-clamp: 2;
+    line-height: 22px;
+    margin: 0 0 12px;
+    overflow: hidden;
+}
+
+.news-card-meta {
+    align-items: center;
+    color: #64768C;
+    display: flex;
+    font-size: 12px;
+    font-weight: 400;
+    gap: 4px;
+    line-height: 16px;
+    margin: auto 0 0;
+}
+
+.news-card-meta time {
+    color: #64768C;
+}
+
+.news-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+}
+
+.news-view-all {
+    align-items: center;
+    color: #FB4E0B;
+    display: inline-flex;
+    font-size: 16px;
+    font-weight: 500;
+    gap: 5px;
+    line-height: 18px;
+}
+
+.news-view-all:focus, .news-view-all:hover {
+    text-decoration: none;
+    color: #FB4E0B;
+}
+
+@media (max-width: 991.98px) {
+    .news-grid {
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .news-section {
+        padding: 44px 0;
+    }
+    .news-section .news-shell {
+        padding: 0 20px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+
+    .news-heading {
+        margin-bottom: 24px;
+    }
+
+    .news-heading-accent {
+        height: 2px;
+        margin-bottom: 20px;
+        width: 68px;
+    }
+
+    .news-heading h2 {
+        font-size: 36px;
+        line-height: 30px;
+    }
+
+    .news-grid {
+        gap: 20px;
+        grid-template-columns: 1fr;
+    }
+
+    .news-card-image {
+        aspect-ratio: 2.2 / 1;
+        height: 160px;
+    }
+
+    .news-card-content {
+        padding: 16px;
+    }
+
+    .news-card-categories {
+        font-size: 14px;
+        gap: 8px;
+        line-height: 16px;
+        margin-bottom: 12px;
+    }
+
+    .news-category-divider {
+        height: 17px;
+    }
+
+    .news-card h3 {
+        -webkit-line-clamp: inherit;
+        font-size: 16px;
+        line-clamp: inherit;
+        line-height: 18px;
+        margin-bottom: 12px;
+    }
+
+    .news-card-meta {
+        color: #384D6A;
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    .news-footer {
+        justify-content: flex-start;
+        margin-top: 32px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .news-card {
+        transition: none;
+    }
+}

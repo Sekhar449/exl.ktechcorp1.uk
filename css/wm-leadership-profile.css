@@ -1,0 +1,277 @@
+.executive-leadership {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  /* background: linear-gradient(112deg, #384d6a 0%, #172f50 44%, #001632 100%); */
+  color: #fff;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.executive-leadership__inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 60px 64px 60px;
+}
+
+.executive-leadership__glow {
+  position: absolute;
+  z-index: 0;
+  top: -145px;
+  right: -40px;
+  width: 775px;
+  height: 473px;
+  object-fit: cover;
+  transform: rotate(91.64deg) scaleY(-1);
+  transform-origin: center;
+  opacity: 0.58;
+  filter: blur(15px);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.executive-leadership__breadcrumbs {
+  margin-bottom: 48px;
+}
+
+.executive-leadership__breadcrumbs .breadcrumb {
+  --bs-breadcrumb-divider: ">";
+  font-size: 16px;
+  line-height: 18px;
+}
+
+.executive-leadership__breadcrumbs .breadcrumb-item,
+.executive-leadership__breadcrumbs .breadcrumb-item a {
+  color: #abafb4;
+  text-decoration: none;
+}
+
+.executive-leadership__breadcrumbs .breadcrumb-item.active {
+  color: #fff;
+}
+
+.executive-leadership__profile {
+  display: grid;
+  grid-template-areas:
+    "portrait identity"
+    "portrait about";
+  grid-template-columns: minmax(0, 400px) minmax(0, 772px);
+  grid-template-rows: auto auto;
+  align-content: center;
+  align-items: start;
+  column-gap: 48px;
+  row-gap: 32px;
+}
+
+.executive-leadership__portrait {
+  grid-area: portrait;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.executive-leadership__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.executive-leadership__identity {
+  grid-area: identity;
+  align-self: end;
+  width: 100%;
+}
+
+.executive-leadership__eyebrow {
+  margin: 0 0 20px;
+  color: #fb4e0b;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 22px;
+  text-transform: uppercase;
+}
+
+.executive-leadership__identity h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 40px;
+  text-transform: uppercase;
+}
+
+.executive-leadership__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.executive-leadership__role {
+  margin: 0;
+  color: #b8c5cd;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.executive-leadership__linkedin {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: linear-gradient(90deg, rgba(0, 22, 50, 0.65), rgba(56, 77, 106, 0.65));
+  color: #fff;
+  font-size: 12px;
+  line-height: 12px;
+  text-decoration: none;
+}
+
+.executive-leadership__linkedin img {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.executive-leadership__about {
+  grid-area: about;
+  align-self: start;
+  color: #b8c5cd;
+}
+
+.executive-leadership__about h2 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.executive-leadership__copy {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 24px;
+}
+
+.executive-leadership__copy p {
+  margin: 0;
+}
+
+.executive-leadership__copy p + p {
+  margin-top: 24px;
+}
+
+.leadership-newsletter {
+    border-radius: 0 !important;
+}
+
+.leadership-newsletter.newsletter-component-award::before {
+    display: none !important;
+}
+
+.newsletter-component.newsletter-component-award.leadership-newsletter {
+  margin-top: 0;
+}
+
+@media (max-width: 991.98px) {
+  .executive-leadership__inner {
+    padding: 32px 20px 44px;
+  }
+
+  .executive-leadership__glow {
+    top: 270px;
+    right: -220px;
+    opacity: 0.32;
+  }
+
+  .executive-leadership__breadcrumbs {
+    display: none;
+  }
+
+  .executive-leadership__profile {
+    grid-template-areas:
+      "identity"
+      "portrait"
+      "about";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    row-gap: 32px;
+  }
+
+  .executive-leadership__portrait {
+    max-width: none;
+    border-radius: 12px;
+  }
+
+  .executive-leadership__identity {
+    align-self: start;
+  }
+
+  .executive-leadership__eyebrow {
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 16px;
+  }
+
+  .executive-leadership__identity h1 {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  .executive-leadership__meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 8px;
+  }
+
+  .executive-leadership__role {
+    font-size: 18px;
+    line-height: 18px;
+  }
+
+  .executive-leadership__linkedin {
+    gap: 5px;
+    padding: 7px 10px;
+    border-radius: 17px;
+    font-size: 9px;
+    line-height: 9px;
+  }
+
+  .executive-leadership__linkedin img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .executive-leadership__about {
+    opacity: 0.8;
+  }
+
+  .executive-leadership__about h2 {
+    margin-bottom: 12px;
+    font-size: 18px;
+    line-height: 18px;
+  }
+
+  .executive-leadership__copy {
+    color: #fff;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .executive-leadership__copy p + p {
+    margin-top: 22px;
+  }
+}

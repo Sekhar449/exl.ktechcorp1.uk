@@ -1,0 +1,441 @@
+.authors-perspectives {
+    --rp-gap: 24px;
+    --rp-ink: #172F50;
+    --rp-muted: #384D6A;
+    --rp-orange: #FB4E0B;
+    background: linear-gradient(90deg, #FEF7F4 0.01%, #D9CFC8 64.4%);
+    color: var(--rp-ink);
+    padding: 68px 64px;
+}
+
+.authors-perspectives__inner {
+    margin: 0 auto;
+    max-width: 1440px;
+}
+
+.authors-perspectives__header {
+    margin-bottom: 32px;
+}
+
+.authors-perspectives__rule {
+    background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+    display: block;
+    height: 4px;
+    margin-bottom: 24px;
+    width: 115px;
+}
+
+.authors-perspectives__header h2 {
+    color: var(--rp-ink);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.authors-perspectives__header h2 span {
+    display: block;
+    color: var(--rp-orange);
+}
+
+.authors-perspectives__viewport {
+    overflow: hidden;
+}
+
+.authors-perspectives__track {
+    display: flex;
+    gap: var(--rp-gap);
+    transition: transform 450ms ease;
+    will-change: transform;
+}
+
+.authors-perspectives__card {
+    display: flex;
+    flex: 0 0 calc((100% - (2 * var(--rp-gap))) / 3);
+    flex-direction: column;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 14px;
+    background: var(--exl-white);
+    transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.authors-perspectives__card:hover .authors-perspectives__image {
+    transform: scale(1.05);
+}
+
+.authors-perspectives__image {
+    width: 100%;
+    height: 212px;
+    flex: 0 0 212px;
+    object-fit: cover;
+    object-position: center 42%;
+    transition: transform 1s;
+}
+
+.authors-perspectives__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    padding: 24px 32px 32px;
+    position: relative;
+}
+
+.authors-perspectives__categories {
+    align-items: center;
+    color: var(--rp-orange);
+    display: flex;
+    font-size: 16px;
+    font-weight: 700;
+    gap: 8px;
+    line-height: 18px;
+    margin: 0 0 20px;
+    white-space: nowrap;
+}
+
+.authors-perspectives__categories span+span {
+    padding-left: 9px;
+    border-left: 1px solid #aeb8c3;
+}
+
+.authors-perspectives__content h3 {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    color: #001632;
+    display: -webkit-box;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 22px;
+    margin: 0;
+    overflow: hidden;
+}
+
+.authors-perspectives__date {
+    color: #64768C;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    margin: 12px 0 0;
+    text-transform: uppercase;
+}
+
+.authors-perspectives__byline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+.authors-perspectives__author {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+.authors-perspectives__author img {
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.authors-perspectives__author span {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.12;
+}
+
+.authors-perspectives__author strong {
+    color: var(--rp-muted);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.authors-perspectives__author small {
+    color: #384D6A;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 18px;
+    margin-top: 3px;
+}
+
+.authors-perspectives__read {
+    display: grid;
+    width: 24px;
+    height: 38px;
+    flex: 0 0 24px;
+    place-items: center;
+}
+
+.authors-perspectives__read {
+    transition: transform 180ms ease;
+}
+
+/* .authors-perspectives__read:hover, .authors-perspectives__read:focus-visible {
+    transform: translateX(4px);
+} */
+
+.authors-perspectives__controls {
+    display: grid;
+    grid-template-columns: minmax(0, 800px) auto 1fr;
+    align-items: center;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.authors-perspectives__pagination {
+    display: flex;
+    gap: 14px;
+}
+
+.authors-perspectives__pagination button {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    height: 22px;
+    padding: 0;
+    width: 100%;
+}
+
+.authors-perspectives__pagination button::after {
+    background: #384D6A;
+    content: "";
+    display: block;
+    height: 1.5px;
+    transition: background-color 180ms ease, height 180ms ease;
+}
+
+.authors-perspectives__pagination button[aria-current="true"]::after {
+    background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+    height: 1.5px;
+}
+
+.authors-perspectives__arrows {
+    display: flex;
+    gap: 18px;
+}
+
+.authors-perspectives__arrow {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    display: grid;
+    height: 23px;
+    padding: 0;
+    place-items: center;
+    width: 23px;
+}
+
+
+.authors-perspectives__arrow:disabled,
+.authors-perspectives__arrow:disabled:hover {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.authors-perspectives__all {
+    justify-self: end;
+    color: var(--rp-orange);
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.authors-perspectives__all span {
+    display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: 5px;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-left: 6px solid var(--rp-orange);
+    vertical-align: middle;
+}
+
+.authors-perspectives__load-more {
+    display: none;
+}
+
+.authors-perspectives [hidden] {
+    display: none !important;
+}
+
+.authors-perspectives button:focus-visible,
+.authors-perspectives a:focus-visible {
+    outline: 3px solid #172f50;
+    outline-offset: 3px;
+}
+
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .authors-perspectives {
+        padding-right: 5vw;
+        padding-left: 5vw;
+    }
+
+    .authors-perspectives__card {
+        flex-basis: calc((100% - var(--rp-gap)) / 2);
+    }
+
+    .authors-perspectives__content {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+    .authors-perspectives__controls {
+        grid-template-columns: minmax(0, 1fr) auto auto;
+    }
+
+    .authors-perspectives__pagination {
+        gap: 9px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .authors-perspectives {
+        padding: 37px 16px 36px;
+        background: linear-gradient(108deg, #fff8f5 0%, #d8ccc5 100%);
+    }
+
+    .authors-perspectives__header {
+        margin-bottom: 35px;
+    }
+
+    .authors-perspectives__rule {
+        width: 60px;
+        height: 2px;
+        margin-bottom: 15px;
+    }
+
+    .authors-perspectives__header h2 {
+        font-size: 29px;
+        line-height: .94;
+    }
+
+    .authors-perspectives__viewport {
+        overflow: visible;
+    }
+
+    .authors-perspectives__track {
+        display: flex;
+        flex-direction: column;
+        gap: 17px;
+        transform: none !important;
+    }
+
+    .authors-perspectives__card {
+        width: 100%;
+        height: 262px;
+        flex: none;
+        border-radius: 15px;
+    }
+
+    .authors-perspectives__card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .authors-perspectives__image {
+        height: 140px;
+        flex-basis: 140px;
+        object-position: center 42%;
+    }
+
+    .authors-perspectives__content {
+        padding: 18px 14px 10px;
+    }
+
+    .authors-perspectives__categories {
+        gap: 8px;
+        margin-bottom: 10px;
+        font-size: 12px;
+        line-height: 1;
+    }
+
+    .authors-perspectives__categories span+span {
+        padding-left: 8px;
+    }
+
+    .authors-perspectives__content h3 {
+        font-size: 14px;
+        line-height: 1.18;
+    }
+
+    .authors-perspectives__date {
+        position: absolute;
+        right: 14px;
+        bottom: 13px;
+        margin: 0;
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    .authors-perspectives__byline {
+        position: absolute;
+        bottom: 15px;
+        left: 14px;
+        margin: 0;
+    }
+
+    .authors-perspectives__author {
+        gap: 8px;
+    }
+
+    .authors-perspectives__author img {
+        width: 21px;
+        height: 21px;
+        flex-basis: 21px;
+    }
+
+    .authors-perspectives__author span {
+        line-height: 1;
+    }
+
+    .authors-perspectives__author strong {
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .authors-perspectives__author small {
+        margin-top: 2px;
+        font-size: 10px;
+    }
+
+    .authors-perspectives__read,
+    .authors-perspectives__controls {
+        display: none;
+    }
+
+    .authors-perspectives__load-more {
+        display: block;
+        width: min(246px, 100%);
+        height: 39px;
+        margin: 28px auto 0;
+        border: 1px solid #ff7b12;
+        border-radius: 24px;
+        background: linear-gradient(100deg, #ff4d0a 0%, #ff8319 100%);
+        color: #fff;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        cursor: pointer;
+    }
+
+    .authors-perspectives__load-more:hover {
+        background: linear-gradient(100deg, #e94205 0%, #f8750d 100%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .authors-perspectives__track,
+    .authors-perspectives__card,
+    .authors-perspectives__read::after,
+    .authors-perspectives__pagination button::after {
+        transition: none;
+    }
+}

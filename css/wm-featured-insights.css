@@ -1,0 +1,77 @@
+ /* Added by Shrikant for featured insights Start */
+
+.wm-featured-emea.featured-insights .wm-insight-card:hover {
+  transform: none;
+}
+
+.thumb-copy {
+    display: flex;
+    flex-direction: column;
+    padding: 6px 0;
+    width: 100%;
+}
+
+.thumb-copy .category {
+    margin-bottom: 0;
+}
+
+.wm-featured-emea.featured-insights .category a {
+  text-transform: uppercase !important;
+}
+
+.wm-featured-emea.featured-insights .category a span {
+    margin-left: 4px;
+}
+
+.featured-insights .exl-container {
+    padding: 0 68px !important;
+    margin: 0 auto;
+    max-width: 1440px;
+}
+
+/* dark theme css */
+
+.wm-featured-emea.featured-insights.dark-theme {
+    background: #001632;
+}
+
+.wm-featured-emea.dark-theme .wm-insight-btn {
+    border: 0.73px solid var(--exl-white);
+    color: var(--exl-white);
+}
+.wm-featured-emea.dark-theme h2, .wm-featured-emea.dark-theme .title {
+    color: var(--exl-white);
+}
+.wm-featured-emea.featured-insights.dark-theme .category a:hover {
+    color: var(--exl-white) !important;
+}
+
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+    .featured-insights .exl-container {
+        padding: 0 60px !important;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .featured-insights .exl-container {
+        padding: 0 24px !important;
+    }   
+
+    .wm-featured-emea {
+        padding: 44px 0 111px 0;
+        position: relative;
+    }
+
+    .wm-featured-emea .wm-insight-btn {
+        margin-top: 32px;
+        float: left;
+        position: absolute;
+        bottom: 44px;
+        left: 24px;
+        display: block !important;
+    }
+}
+
+ 
+
+/*added by shrikant for featured insights End */
