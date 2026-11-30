@@ -1,0 +1,4 @@
+/* Overrides */
+.ms-options-wrap, .ms-options-wrap *{
+    position: relative;
+}

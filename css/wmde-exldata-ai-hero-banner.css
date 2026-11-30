@@ -1,0 +1,75 @@
+.exldata-ai-hero{
+  height: auto !important;
+}
+@media (min-width: 992px) {
+
+    .exldata-ai-hero {
+       padding: 80px 0 80px;
+    }
+}
+
+.exldata-ai-hero .exl-hero-description {
+    font-family: Yantramanav;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 22px;
+    color: #FFF;
+    margin-bottom: 40px;
+  }
+  @media (max-width: 575.98px) {
+    .exldata-ai-hero .exl-hero-description {
+      font-size: 16px;
+      line-height: 20px;
+      margin-bottom: 24px;
+    }
+  }
+  .wm-exl-cta-wrapper {
+    display: flex;
+    gap: 20px;
+  }
+  .wm-exl-btn {
+    padding: 10px 20px;
+    min-height: 44px;
+    font-family: Yantramanav;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+    border-radius: 40px;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .wm-exl-btn.wm-orange-btn {
+      border: 1px solid #FB4E0B;
+      background: linear-gradient(89deg, #F74D0C 1.1%, #FFA82B 212.29%);
+      color: #FFF;
+  }
+  .wm-exl-btn.wm-trans-btn {
+    border: 1px solid #FFF;
+    background: transparent;
+    color: #FFF;
+  }
+  .wm-exl-btn.wm-trans-btn:hover {
+    background: linear-gradient(89deg, #F74D0C 1.1%, #FFA82B 212.29%);
+    border: 1px solid #FB4E0B;
+    color: #fff;
+  }
+  @media (max-width: 575.98px) {
+    .wm-exl-btn {
+      font-size: 14px;
+      font-weight: 500;
+      min-height: 36px;
+      padding: 8px 20px;
+    }
+  }
+
+  @media screen and (max-width: 767px) {
+    .exldata-ai-hero .exl-shell {
+        padding: 0 20px !important;
+    }
+
+    .banner-grid-wrapper{
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+}

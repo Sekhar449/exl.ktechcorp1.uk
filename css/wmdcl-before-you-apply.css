@@ -1,0 +1,199 @@
+.exl-before-overview {
+  background: var(--Gradients-Navy-to-Slate-Blue, linear-gradient(90deg, #001632 0%, var(--colour-Primary-Blue-500, #172F50) 50%, #384D6A 100%));
+  color: var(--exl-white);
+  isolation: isolate;
+  overflow: hidden;
+  padding: 60px 0;
+  position: relative;
+}
+
+.exl-before-overview::before {
+  background: url(../images/industry-section-bg.png) right top / auto 80% no-repeat;
+  content: "";
+  inset: 0;
+  opacity: 0.95;
+  position: absolute;
+  top: -300px;
+  z-index: -1;
+}
+
+.exl-before-overview::after {
+  background: url(../images/achievement-bg.png) left bottom / auto 80% no-repeat;
+  content: "";
+  inset: 0;
+  opacity: 0.95;
+  position: absolute;
+  bottom: 0;
+  z-index: -1;
+}
+
+.exl-before-overview__container {
+  width: min(100% - 9.5%, 1730px);
+  padding: 0;
+}
+
+.exl-before-overview__title {
+  color: var(--exl-white);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 38px;
+  margin: 0 0 40px;
+  text-transform: uppercase;
+}
+
+.exl-before-overview__title span {
+  color: #f74d0c;
+}
+
+.exl-before-overview__grid {
+  --bs-gutter-x: 32px;
+  --bs-gutter-y: 32px;
+}
+
+.exl-before-overview__card {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  background: rgb(208 222 237 / 7%);
+  border-radius: 14px;
+  border: 1px solid rgb(191 208 224 / 25%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 8%), 0 8px 30px rgb(0 0 0 / 8%);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 40px;
+  width: 100%;
+}
+
+.exl-about-card-icon {
+  align-items: center;
+  background: #001632;
+  border-radius: 100%;
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  width: 40px;
+}
+
+.exl-before-overview__card img {
+  max-height: 28px;
+  max-width: max-content;
+}
+
+.exl-before-overview__icon {
+  align-items: center;
+  background: #001632;
+  border-radius: 100%;
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  padding: 8px;
+  width: 40px;
+}
+
+.exl-before-overview__icon img {
+  max-height: 18px;
+  max-width: 18px;
+}
+
+.exl-before-overview__card-title {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--exl-white);
+  display: -webkit-box;
+  font-size: 24px;
+  font-weight: 700;
+  line-clamp: 2;
+  line-height: 28px;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.exl-before-overview__card p {
+  color: #B8C5CD;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  margin: 0;
+}
+
+@media (max-width: 991.98px) {
+  .exl-before-overview {
+    background: linear-gradient(112deg, #061a33 0%, #102846 51%, #2b425e 100%);
+    padding: 44px 0;
+  }
+
+  .exl-before-overview::before {
+    background-position: center center;
+    background: url(../images/industry-section-bg.png) center right / 100% 40% no-repeat;
+    opacity: 0.5;
+  }
+
+  .exl-before-overview__container {
+    width: auto;
+    margin: 0 5%;
+  }
+
+  .exl-before-overview__title {
+    font-size: 36px;
+    line-height: 30px;
+    margin-bottom: 24px;
+    max-width: 620px;
+  }
+
+  .exl-before-overview__grid {
+    --bs-gutter-x: 0;
+    --bs-gutter-y: 24px;
+  }
+
+  .exl-before-overview__card {
+    background: rgba(56, 77, 106, 0.20);
+    border-radius: 14px;
+    gap: 16px;
+    padding: 24px 32px;
+  }
+
+  .exl-before-overview__card-title {
+    -webkit-line-clamp: inherit;
+    font-size: 24px;
+    line-clamp: inherit;
+    line-height: 28px;
+    max-width: none;
+  }
+
+  .exl-before-overview__card p {
+    font-size: 16px;
+    letter-spacing: -0.25px;
+    line-height: 18px;
+    max-width: 530px;
+    text-overflow: inherit;
+    white-space: normal;
+  }
+  .exl-before-overview::after {
+    content: none;
+    visibility: hidden;
+  }
+}
+
+@media (max-width: 400px) {
+  .exl-before-overview__container {
+    margin-right: 20px;
+    margin-left: 20px;
+  }
+
+  .exl-before-overview__title {
+    font-size: 36px;
+    line-height: 30px;
+    margin-bottom: 24px;
+  }
+
+  .exl-before-overview__card {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .exl-before-overview__card-title {
+    font-size: 24px;
+    line-height: 28px;
+    margin-bottom: 0;
+  }
+}

@@ -1,0 +1,321 @@
+.global-presence-section {
+    padding: 60px clamp(20px, 6.25vw, 90px);
+    background: #001632;
+}
+
+.global-presence-panel {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    max-width: 1260px;
+    min-height: 812px;
+    margin: 0 auto;
+    padding: 60px 0 0;
+    overflow: hidden;
+    border: 1px solid rgba(138, 166, 198, 0.34);
+    border-radius: 14px;
+    background:
+        linear-gradient(180deg, rgba(0, 35, 80, 0.2) 50%, rgba(23, 47, 80, 0.2) 75%, rgba(0, 76, 182, 0.2)),
+        #001632;
+}
+
+.global-presence-glow {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.global-presence-glow-image {
+    position: absolute;
+    top: 64%;
+    left: 50%;
+    width: 1200px;
+    max-width: none;
+    height: auto;
+    opacity: 0.4;
+    filter: blur(15px);
+    mix-blend-mode: screen;
+}
+
+.global-presence-glow-image--one {
+    transform: translate(-50%, -50%) rotate(-39deg) scaleY(-1);
+}
+
+.global-presence-glow-image--two {
+    transform: translate(-50%, -50%) rotate(-141deg);
+    opacity: 0.4;
+}
+
+.global-presence-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.global-presence-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(100%, 800px);
+    text-align: center;
+    padding: 0 68px;
+}
+
+.global-presence-title {
+    margin: 0 0 24px;
+    color: #fff;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    text-transform: uppercase;
+}
+
+.global-presence-title span {
+    display: block;
+}
+
+.global-presence-title span:last-child {
+    color: #fb4e0b;
+}
+
+.global-presence-description {
+    margin: 0;
+    color: #b8c5cd;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 22px;
+}
+
+.global-presence-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    margin-top: 24px;
+    padding: 0 20px;
+    border: 1px solid #fb4e0b;
+    border-radius: 40px;
+    background: linear-gradient(84deg, #f74d0c 1%, #ffa82b 212%);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.global-presence-cta:hover,
+.global-presence-cta:focus-visible {
+    color: #fff;
+    filter: brightness(1.08);
+}
+
+.global-presence-map {
+    position: relative;
+    width: min(100%, 966px);
+    height: 480px;
+    overflow: auto;
+    /* overflow-y: hidden; */
+    padding-bottom: 60px;
+}
+
+.global-presence-map-art {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 965.734px;
+    height: 419.75px;
+}
+
+.global-presence-map-art img {
+    display: block;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}
+
+.global-presence-markers {
+    position: absolute;
+    inset: 0;
+    width: 965.734px;
+}
+
+.global-presence-marker {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    width: max-content;
+    transform: translateX(-50%);
+    color: #fef7f4;
+    text-align: center;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.global-presence-marker::before {
+    position: absolute;
+    z-index: -1;
+    top: -17px;
+    left: 50%;
+    width: 93.9167px;
+    height: 93.9167px;
+    transform: translateX(-50%);
+    background: url("../images/marker-glow-desktop.svg") center / contain no-repeat;
+    content: "";
+}
+
+.global-presence-marker-count {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fef7f4;
+    box-shadow: 0 3px 4px rgba(10, 22, 40, 0.25);
+    color: #fb4e0b;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.global-presence-marker-label {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.global-presence-marker--north-america {
+    top: 17.59%;
+    left: 10.18%;
+}
+
+.global-presence-marker--europe {
+    top: 19.87%;
+    left: 49.16%;
+}
+
+.global-presence-marker--asia {
+    top: 26.93%;
+    left: 61.35%;
+}
+
+.global-presence-marker--south-africa {
+    top: 44.31%;
+    left: 45.60%;
+}
+
+.global-presence-marker--apac {
+    top: 37.45%;
+    left: 66.12%;
+}
+
+.global-presence-marker--south-america {
+    top: 63.68%;
+    left: 24.06%;
+}
+
+@media (max-width: 767.98px) {
+    .global-presence-section {
+        padding: 0;
+    }
+
+    .global-presence-heading  {
+        padding: 0 20px;
+    }
+
+    .global-presence-panel {
+        min-height: 0;
+        padding: 44px 0 0;
+        border-right: 0;
+        border-left: 0;
+        border-radius: 0;
+    }
+
+    .global-presence-map {
+        padding: 0 24px;
+        overflow: auto;
+    }
+
+    .global-presence-glow-image {
+        top: 304px;
+        width: 454px;
+        filter: blur(6px);
+        opacity: 0.4;
+    }
+
+    .global-presence-glow-image--one {
+        left: 45%;
+    }
+
+    .global-presence-glow-image--two {
+        left: 55%;
+        opacity: 0.4;
+    }
+
+    .global-presence-content {
+        gap: 40px;
+    }
+
+    .global-presence-heading {
+        width: 100%;
+    }
+
+    .global-presence-title {
+        margin-bottom: 20px;
+        font-size: 36px;
+        line-height: 30px;
+    }
+
+    .global-presence-description {
+        font-size: 18px;
+        line-height: 18px;
+    }
+
+    .global-presence-cta {
+        margin-top: 24px;
+    }
+
+
+
+    .global-presence-map-art {
+        /* inset: 0 auto auto -170.13px; */
+        width: 966.266px;
+        height: 420px;
+    }
+
+    .global-presence-marker {
+        gap: 5px;
+        font-size: 12px;
+    }
+
+    .global-presence-marker::before {
+        top: -16px;
+        width: 85.1423px;
+        height: 85.1423px;
+        background-image: url("../images/marker-glow-mobile.svg");
+    }
+
+    .global-presence-marker-count {
+        width: 27px;
+        height: 27px;
+        font-size: 14px;
+    }
+
+    .global-presence-marker-label {
+        font-size: 12px;
+    }
+
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .global-presence-cta {
+        transition: filter 160ms ease;
+    }
+}

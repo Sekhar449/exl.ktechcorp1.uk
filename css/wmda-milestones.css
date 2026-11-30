@@ -1,0 +1,475 @@
+.exl-milestones {
+  --milestones-navy: #001632;
+  --milestones-white: #fff;
+  --milestones-orange: #fb4e0b;
+  --milestones-gold: #ffa82b;
+  --milestones-copy: #b8c5cd;
+  --milestones-grid: rgba(184, 197, 205, 0.1);
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 60px 64px;
+
+  color: var(--milestones-white);
+  background: var(--milestones-navy);
+
+  font-family: "Yantramanav", sans-serif;
+  letter-spacing: 0;
+}
+
+.exl-milestones,
+.exl-milestones *,
+.exl-milestones *::before,
+.exl-milestones *::after {
+  box-sizing: border-box;
+}
+
+/*
+* Background artwork.
+*/
+.exl-milestones::before {
+    background: url(../images/milestone-bg.png) center / contain no-repeat;
+    content: "";
+    height: 581px;
+    opacity: 0.7;
+    pointer-events: none;
+    position: absolute;
+    right: 0px;
+    top: -10px;
+    width: 486px;
+    z-index: -1;
+}
+
+.exl-milestones::after {
+  position: absolute;
+  z-index: -1;
+
+  top: -60.75px;
+  right: -155px;
+
+  width: 796px;
+  height: 486px;
+
+  transform: rotate(-90deg);
+
+  background:
+    url("../assets/images/milestones-flare.png")
+    center / cover
+    no-repeat;
+
+  mix-blend-mode: lighten;
+  opacity: 0.588;
+
+  pointer-events: none;
+
+  content: "";
+}
+
+/*
+* Bootstrap container.
+*/
+.exl-milestones .milestones-container {
+  max-width: 1312px;
+  padding: 0;
+}
+
+/*
+* Intro.
+*/
+.exl-milestones .milestones-intro {
+  margin-bottom: 60px;
+}
+
+.exl-milestones .milestones-title {
+  margin: 0 0 24px;
+
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 38px;
+
+  text-transform: uppercase;
+}
+
+.exl-milestones .milestones-title span {
+  display: block;
+
+  color: var(--milestones-orange);
+}
+
+.exl-milestones .milestones-intro__description {
+  margin: 0;
+
+  color: var(--milestones-copy);
+
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 28px;
+}
+
+/*
+* Layout.
+*/
+.exl-milestones .milestones-layout {
+  --bs-gutter-x: 40px;
+  --bs-gutter-y: 60px;
+}
+
+.exl-milestones .milestones-content {
+  min-width: 0;
+
+  padding-right: 80px;
+}
+
+.exl-milestones .milestones-label {
+  margin: 0 0 60px;
+
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 28px;
+
+  text-transform: uppercase;
+}
+
+.exl-milestones .milestones-details {
+  min-height: 270px;
+}
+
+.exl-milestones .milestones-details.is-changing {
+  animation:
+    milestones-content-reveal
+    220ms ease-out;
+}
+
+.exl-milestones .milestones-year {
+  margin: 0 0 12px;
+
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 78px;
+}
+
+.exl-milestones .milestones-description {
+  margin: 0;
+
+  color: var(--milestones-copy);
+
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 28px;
+
+  overflow-wrap: anywhere;
+}
+
+/*
+* Graph column.
+*/
+.exl-milestones .milestones-graph-column {
+  min-width: 0;
+
+  padding-left: 58.81px;
+}
+
+/*
+* Graph scroll area.
+*/
+.exl-milestones .milestones-scroll {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  overscroll-behavior-x: contain;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    var(--milestones-orange)
+    transparent;
+}
+
+/*
+* SVG.
+*/
+.exl-milestones .milestones-svg {
+  display: block;
+
+  max-width: none;
+
+  height: 480px;
+  width: 100%;
+}
+
+/*
+* Grid.
+*/
+.exl-milestones .milestones-grid-line {
+  stroke: var(--milestones-grid);
+  stroke-width: 1;
+}
+
+/*
+* Main graph line.
+*/
+.exl-milestones .milestones-line {
+  fill: none;
+
+  stroke-width: 8;
+
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/*
+* Area gradient.
+*/
+.exl-milestones .milestones-gradient-top {
+  stop-color: var(--milestones-gold);
+  stop-opacity: 0.6;
+}
+
+.exl-milestones .milestones-gradient-bottom {
+  stop-color: var(--milestones-orange);
+  stop-opacity: 0;
+}
+
+/*
+* Line gradient.
+*/
+.exl-milestones .milestones-stroke-start {
+  stop-color: var(--milestones-orange);
+}
+
+.exl-milestones .milestones-stroke-end {
+  stop-color: var(--milestones-gold);
+}
+
+/*
+* Graph points.
+*/
+.exl-milestones .milestones-point {
+  cursor: pointer;
+  outline: none;
+}
+
+.exl-milestones .milestones-hit-area {
+  fill: transparent;
+}
+
+.exl-milestones .milestones-dot {
+  fill: var(--milestones-white);
+
+  stroke: var(--milestones-white);
+  stroke-width: 0;
+
+  transition:
+    r 180ms ease,
+    fill 180ms ease,
+    stroke-width 180ms ease;
+}
+
+.exl-milestones
+.milestones-point.is-active
+.milestones-dot {
+  fill: var(--milestones-orange);
+
+  stroke-width: 9;
+}
+
+.exl-milestones .milestones-focus-ring {
+  fill: none;
+
+  stroke: var(--milestones-gold);
+  stroke-width: 2;
+
+  stroke-dasharray: 4 3;
+
+  opacity: 0;
+}
+
+.exl-milestones
+.milestones-point:focus-visible
+.milestones-focus-ring {
+  opacity: 1;
+}
+
+.exl-milestones
+.milestones-point:hover
+.milestones-dot {
+  fill: var(--milestones-gold);
+}
+
+.exl-milestones
+.milestones-point.is-active:hover
+.milestones-dot {
+  fill: var(--milestones-orange);
+}
+
+/*
+* Year labels on graph.
+*/
+.exl-milestones .milestones-point text {
+  fill: var(--milestones-white);
+
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/*
+* No-script message.
+*/
+.exl-milestones .milestones-noscript {
+  margin-top: 30px;
+
+  color: var(--milestones-copy);
+
+  font-size: 16px;
+}
+
+/*
+* Content animation.
+*/
+@keyframes milestones-content-reveal {
+  from {
+    opacity: 0.35;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*
+* Tablet / desktop.
+*/
+@media (max-width: 1199.98px) and (min-width: 992px) {
+
+  .exl-milestones {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .exl-milestones
+  .milestones-content {
+    padding-right: 32px;
+  }
+
+  .exl-milestones
+  .milestones-graph-column {
+    padding-left: 20px;
+  }
+
+}
+
+/*
+* Mobile / tablet.
+*/
+@media (max-width: 991.98px) {
+
+  .exl-milestones {
+    padding: 60px 20px;
+  }
+
+  .exl-milestones::after {
+    top: -68px;
+    right: -68px;
+
+    width: 350px;
+    height: 214px;
+
+    background-image:
+      url("../assets/images/milestones-flare-mobile.png");
+  }
+
+  .exl-milestones
+  .milestones-title {
+    margin-bottom: 20px;
+
+    font-size: 36px;
+    line-height: 30px;
+  }
+
+  .exl-milestones
+  .milestones-intro__description {
+    font-size: 20px;
+    line-height: 22px;
+  }
+
+  .exl-milestones
+  .milestones-content {
+    padding-right: 20px;
+  }
+
+  .exl-milestones
+  .milestones-label {
+    margin-bottom: 20px;
+
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+  }
+
+  .exl-milestones
+  .milestones-details {
+    min-height: 0;
+  }
+
+  .exl-milestones
+  .milestones-year {
+    font-size: 48px;
+    line-height: 40px;
+  }
+
+  .exl-milestones
+  .milestones-description {
+    font-size: 20px;
+    line-height: 22px;
+  }
+
+  .exl-milestones
+  .milestones-graph-column {
+    padding-left: 20px;
+  }
+
+  .exl-milestones
+  .milestones-svg {
+    height: 206px;
+  }
+
+  .exl-milestones
+  .milestones-line {
+    stroke-width: 4;
+  }
+
+  .exl-milestones
+  .milestones-point.is-active
+  .milestones-dot {
+    stroke-width: 4;
+  }
+
+  .exl-milestones
+  .milestones-point text {
+    font-size: 14px;
+  }
+
+}
+
+/*
+* Reduced motion.
+*/
+@media (prefers-reduced-motion: reduce) {
+
+  .exl-milestones
+  .milestones-details.is-changing {
+    animation: none;
+  }
+
+  .exl-milestones
+  .milestones-dot {
+    transition: none;
+  }
+
+}

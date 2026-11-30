@@ -1,0 +1,132 @@
+/* Industry achievements section css - start */
+  .wme-industries-achievements .wm-exl-btn {
+    padding: 10px 20px;
+    min-height: 44px;
+    font-family: Yantramanav;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+    border-radius: 40px;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .wme-industries-achievements .wm-exl-btn.wm-orange-btn {
+      border: 1px solid #FB4E0B;
+      background: linear-gradient(89deg, #F74D0C 1.1%, #FFA82B 212.29%);
+      color: #FFF;
+  }
+   .wme-industries-achievements {
+    background: linear-gradient(90deg, #FEF7F4 0.01%, #D9CFC8 99.96%);
+   }
+   @media (max-width:1199.98px) {
+    .wme-industries-achievements .wme-testimonials-section__card {
+        flex-basis: min(72rem, 86%);
+    }
+  }
+  @media (min-width:1200px) {
+    .wme-industries-achievements .wme-testimonials-section__card {
+        flex-basis: min(73.25rem, calc(100% - 11.875rem));
+    }
+  }
+   .wme-testimonials-section.wme-industries-achievements .wme-testimonials-section__quote-panel {
+    padding: 24px 30px;
+   }
+   .wme-industries-achievements h2.wme-testimonials-section__eyebrow {  
+    color: #172F50;
+    font-size: 44px;
+    line-height: 38px;
+   }
+   .wme-industries-achievements .wme-insurer-heading {
+        font-family: Yantramanav;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 28px; 
+        letter-spacing: -0.24px;
+        max-width: 540px;
+        color: #A3BEE5;
+    }
+
+    .wme-industries-achievements .insurance-stat {
+        text-align: left;
+        gap: 12px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .wme-industries-achievements .insurance-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: #08234b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0;
+        color: #ff620f;
+        font-size: 24px;
+    }
+
+    .wme-industries-achievements .insurance-value {
+        font-size: 32px;
+        font-weight: 300;
+        line-height: 28px;
+        letter-spacing: -0.32px;
+        color: #FFF;
+    }
+
+    .wme-industries-achievements .insurance-label {
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 16px;
+        text-transform: uppercase;
+        color: #fff;
+    }
+    .wme-industries-achievements .cta-group {
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+    
+    .wme-industries-achievements .learn-link {
+        color: #B8C5CD;
+        font-weight: 500;
+        line-height: 16px;
+        font-size: 13px;
+        transition: all 0.3s ease-in-out;
+    }
+    .wme-industries-achievements .learn-link::after {
+        position: relative;
+        content: '';
+        border-top: 10px solid transparent;
+        border-left: 7px solid #ffffff;
+        border-bottom: 10px solid transparent;
+        right: 0;
+        z-index: 1;
+        display: inline-block;
+        margin-left: 10px;
+        top: 5px;
+    }
+    @media (hover: hover) and (pointer: fine) {
+        .wme-industries-achievements .learn-link:hover::after {
+            -webkit-transform: translateX(4px);
+            -moz-transform: translateX(4px);
+            -ms-transform: translateX(4px);
+            -o-transform: translateX(4px);
+            transform: translateX(4px);
+        }
+    }
+
+    @media(max-width:767px) {
+        .wme-testimonials-section.wme-industries-achievements .wme-testimonials-section__quote-panel {
+        padding: 20px;
+        }
+        .wme-industries-achievements .wme-insurer-heading {
+        font-size: 24px;
+        line-height: 28px; 
+        }
+        .wme-industries-achievements .insurance-value {
+        font-size: 24px;
+        line-height: 28px;
+        }
+    }
+/*  Industry achievements section css - end */

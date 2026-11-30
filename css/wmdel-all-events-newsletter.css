@@ -1,0 +1,24 @@
+.stay-updated-events {
+    background-size: cover;
+}
+.stay-updated-events .wm-operate-heading h1 {
+    padding-right: 50px;
+}
+
+@media screen and (max-width: 767px) {
+.newsletter-component.stay-updated-events {
+    padding: 30px 10px;
+}
+}
+
+.newsletter-component.stay-updated-events .submitted-message {
+    color: #fff;
+}
+.newsletter-component.stay-updated-events .hs_error_rollup{
+    display: none;
+}
+
+.newsletter-component.stay-updated-events .hbspt-form .hs-error-msgs label a {
+    color: red !important;
+    font-size: 16px !important;
+}

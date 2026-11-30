@@ -1,0 +1,257 @@
+.exl-statistics {
+    background: linear-gradient(150deg, #FEF7F4 20.42%, #D9CFC8 47.75%);
+    padding: 60px 64px;
+}
+
+.exl-statistics__container {
+    max-width: 1100px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.exl-statistics__grid {
+    --bs-gutter-x: 20px;
+    --bs-gutter-y: 20px;
+}
+
+.exl-statistics__grid>div {
+    display: flex;
+}
+
+.exl-statistics__card {
+    width: 100%;
+    min-height: 170px;
+    padding: 32px 40px;
+    border-radius: 14px;
+    background: var(--exl-white);
+    box-shadow: 0 2px 8px rgb(32 42 54 / 3%);
+}
+
+.exl-statistics__value {
+    color: #FB4E0B;
+    font-size: 60px;
+    font-weight: 300;
+    line-height: 64px;
+    margin: 0 0 12px;
+}
+
+.exl-statistics__label {
+    color: #384D6A;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 22px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 991.98px) {
+    .exl-statistics {
+        padding: 44px 0;
+    }
+
+    .exl-statistics__grid {
+        --bs-gutter-x: 14px;
+        --bs-gutter-y: 14px;
+    }
+
+    .exl-statistics__card {
+        border-radius: 16px;
+        min-height: 140px;
+        padding: 20px 16px;
+    }
+
+    .exl-statistics__value {
+        font-size: 40px;
+        font-weight: 300;
+        line-height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .exl-statistics__label {
+        font-size: 14px;
+        font-weight: 500;
+    }
+}
+
+@media (max-width: 360px) {
+    .exl-statistics__card {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .exl-statistics__value {
+        font-size: 40px;
+    }
+
+    .exl-statistics__label {
+        font-size: 14px;
+    }
+}
+
+
+/* career Employer Equality page */
+.exl-employer-value {
+    padding: 48px 0;
+    font-family: "Yantramanav", sans-serif;
+}
+
+.exl-employer-value__container {
+    max-width: 1426px;
+    padding-right: 60px;
+    padding-left: 60px;
+}
+
+.exl-employer-value__card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 48px 7.2%;
+    border-radius: 21px;
+    color: var(--exl-white);
+    background:
+        radial-gradient(ellipse at 23% 13%, rgb(247 77 12 / 28%), transparent 17%),
+        radial-gradient(ellipse at 83% 16%, rgb(247 77 12 / 13%), transparent 19%),
+        #001632;
+}
+
+.exl-employer-value__card::before {
+    position: absolute;
+    z-index: -1;
+    inset: -10%;
+    background: url("../images/industry-section-bg.png") center 57% / cover no-repeat;
+    content: "";
+    filter: blur(17px);
+    opacity: 0.42;
+    transform: scale(1.08);
+}
+
+.exl-employer-value__row {
+    --bs-gutter-x: 32px;
+}
+
+.exl-employer-value__identity {
+    --bs-gutter-x: 28px;
+}
+
+.exl-employer-value__icon-column {
+    margin-right: 27px;
+    padding-right: 0;
+}
+
+.exl-employer-value__icon {
+    display: block;
+    width: 78px;
+    height: 78px;
+    color: #f74d0c;
+}
+
+.exl-employer-value__title {
+    margin: 0;
+    color: var(--exl-white);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 38px;
+    text-transform: uppercase;
+}
+
+.exl-employer-value__accent,
+.exl-employer-value__prefix {
+    color: #f74d0c;
+}
+
+.exl-employer-value__description {
+    color: #B8C5CD;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 22px;
+    margin: 0;
+}
+
+@media (max-width: 991.98px) {
+    .exl-employer-value {
+        padding: 32px 0;
+    }
+
+    .exl-employer-value__container {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .exl-employer-value__card {
+        background: #001632;
+        border-radius: 20px;
+        min-height: 305px;
+        padding: 24px;
+    }
+
+    .exl-employer-value__card::before {
+        background-position: right bottom;
+        background-size: 70% 100%;
+        filter: none;
+        height: 70%;
+        inset: auto 0 0 auto;
+        opacity: 0.72;
+        transform: none;
+        width: 100%;
+    }
+
+    .exl-employer-value__row {
+        --bs-gutter-y: 0;
+    }
+
+    .exl-employer-value__identity {
+        --bs-gutter-x: 0;
+    }
+
+    .exl-employer-value__icon-column {
+        margin-right: 0;
+        padding: 0;
+    }
+
+    .exl-employer-value__icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .exl-employer-value__title-column {
+        flex: 0 0 100%;
+        width: 100%;
+        margin-top: 18px;
+    }
+
+    .exl-employer-value__title {
+        font-size: 36px;
+        line-height: 30px;
+        max-width: 315px;
+    }
+
+    .exl-employer-value__prefix {
+        color: var(--exl-white);
+    }
+
+    .exl-employer-value__description {
+        font-size: 16px;
+        line-height: 18px;
+        margin-top: 24px;
+        max-width: 330px;
+    }
+}
+
+@media (max-width: 360px) {
+    .exl-employer-value__container {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .exl-employer-value__card {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .exl-employer-value__title {
+        font-size: 30px;
+    }
+
+    .exl-employer-value__description {
+        font-size: 14px;
+    }
+}

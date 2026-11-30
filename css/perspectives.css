@@ -1,0 +1,378 @@
+/* Perspectives — light background, filter pills, 2-col card grid, mobile stack */
+.exl-perspectives {
+    padding: 60px 0 60px;
+    background: linear-gradient(112deg, #f5eeeb 0%, #eee5e1 56%, #e2d9d4 100%);
+}
+
+.exl-perspectives .exl-shell {
+    padding-right: 68px;
+    padding-left: 68px;
+}
+
+.exl-perspectives-rule {
+    display: block;
+    width: 120px;
+    height: 4px;
+    margin-bottom: 18px;
+    background: #ff4b0b;
+}
+
+.exl-perspectives-heading h2 {
+    color: #172F50;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.exl-perspectives-toolbar {
+    align-items: center;
+    border-bottom: 1px solid;
+    border-image: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%) 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 40px;
+    padding-bottom: 24px;
+}
+
+.exl-perspectives-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.exl-perspectives-filters .btn {
+    background: transparent;
+    border-radius: 99px;
+    border: 1px solid #384D6A;
+    color: #384D6A;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 24px;
+    text-transform: uppercase;
+}
+
+.exl-perspectives-filters .btn.active,
+.exl-perspectives-filters .btn:hover {
+    color: var(--exl-white);
+    border: 1px solid var(--Orange-Gradient, #F74D0C);
+    background: linear-gradient(72deg, #F74D0C 20.4%, #FFA82B 163.56%);
+}
+
+.exl-perspectives-count {
+    color: #384D6A;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    margin-left: auto;
+}
+
+.exl-perspectives-count strong {
+    color: #1b3458;
+}
+
+.exl-perspectives-grid {
+    margin-top: 20px;
+}
+
+.exl-perspective-card {
+    background: #FEF7F4;
+    border-radius: 12px;
+    display: flex;
+    height: 100%;
+    overflow: hidden;
+    transition: box-shadow .2s ease;
+}
+
+.exl-perspective-card-img {
+    flex: 0 0 152px;
+    height: 152px;
+    overflow: hidden;
+    position: relative;
+    width: 152px;
+}
+
+.exl-perspective-card:hover .exl-perspective-card-img img {
+    transform: scale(1.1);
+}
+
+.exl-perspective-card-img img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s ease;
+    width: 100%;
+}
+
+.exl-perspective-card-body {
+    background: #FEF7F4;
+    border-radius: 0 0 12px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 20px;
+    position: relative;
+}
+
+.exl-perspective-tags {
+    align-items: center;
+    color: #FB4E0B;
+    display: flex;
+    font-size: 16px;
+    font-weight: 700;
+    gap: 8px;
+    line-height: 18px;
+    margin: 0 0 8px;
+}
+
+.exl-perspective-tags i {
+    width: 1px;
+    height: 13px;
+    background: #aab3bd;
+}
+
+.exl-perspective-card h3 {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    color: #172F50;
+    display: -webkit-box;
+    font-size: 20px;
+    font-weight: 500;
+    line-clamp: 2;
+    line-height: 22px;
+    margin: 0 0 12px;
+    overflow: hidden;
+}
+
+.exl-perspective-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.exl-perspective-meta .authors {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.exl-perspective-meta .authors img {
+    border-radius: 50%;
+    flex: 0 0 24px;
+    height: 24px;
+    object-fit: cover;
+    width: 24px;
+}
+
+.exl-perspective-meta .authors img + img {
+    margin-left: -15px;
+}
+
+.exl-perspective-meta .who {
+    color: #64768C;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;
+    white-space: nowrap;
+}
+
+.exl-perspective-meta .time {
+    color: #384D6A;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    margin-left: auto;
+    text-transform: uppercase;
+}
+
+.exl-perspective-bookmark {
+    align-items: center;
+    background: transparent;
+    border-radius: 50%;
+    border: 0;
+    color: #172F50;
+    display: inline-flex;
+    height: 30px;
+    justify-content: center;
+    padding: 0;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    width: 30px;
+}
+
+.exl-perspective-bookmark svg {
+    width: 10px;
+    height: 15px;
+    fill: none;
+}
+
+.exl-perspectives-more {
+    align-items: center;
+    color: #FB4E0B;
+    display: inline-flex;
+    font-size: 16px;
+    font-weight: 500;
+    gap: 6px;
+    line-height: 18px;
+    margin-top: 40px;
+    text-transform: uppercase;
+}
+
+.exl-perspectives-more svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+}
+
+.exl-perspective-filter-pill-links ul{
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.exl-perspective-filter-pill-links ul li {
+    list-style-type: none;
+    min-width: max-content;
+}
+
+.exl-perspective-filter-pill-links ul li a{
+    background: transparent;
+    border-radius: 999px;
+    border: 1px solid #384D6A;
+    color: #384D6A;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 24px;
+    text-transform: uppercase;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.exl-perspective-filter-pill-links ul li a.bef-link--selected {
+    border-radius: 999px;
+    border: 1px solid #F74D0C;
+    background: linear-gradient(72deg, #F74D0C 20.4%, #FFA82B 163.56%);
+    color: var(--exl-white);
+}
+
+/* .exl-perspective-filter-pill-links{ */
+    /* position: absolute; */
+    /* top: 24rem; */
+    /* padding-left: 68px; */
+    /* width: 61%; */
+/* } */
+
+#views-exposed-form-wmdr-perspecrives-block-1{
+    max-width: 87%;
+}
+
+@media (max-width: 1199.98px) {
+    .exl-perspectives .exl-shell {
+        padding-right: 32px;
+        padding-left: 32px;
+    }
+    .mobile-show {
+        display: block !important;
+        margin-top: 24px;
+    }
+    .mobile-hide {
+        display: none;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .exl-perspectives-count {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .exl-perspectives {
+        padding: 44px 0;
+    }
+
+    .exl-perspectives .exl-shell {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .exl-perspectives-rule {
+        width: 100px;
+        height: 3px;
+        margin-bottom: 14px;
+    }
+
+    .exl-perspectives-heading h2 {
+        font-size: 30px;
+    }
+
+    .exl-perspectives-toolbar {
+        gap: 10px;
+        margin-top: 20px;
+        padding-bottom: 16px;
+    }
+
+    .exl-perspectives-filters {
+        gap: 8px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 4px;
+        -webkit-overflow-scrolling: touch;
+        margin-right: -20px;
+    }
+
+    .exl-perspectives-filters .btn {
+        padding: 8px 14px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .exl-perspectives-grid {
+        margin-top: 22px;
+    }
+
+    .exl-perspective-card {
+        flex-direction: column;
+    }
+
+    .exl-perspective-card-img {
+        aspect-ratio: 16 / 9;
+        flex: 0 0 auto;
+        height: 125px;
+        width: 100%;
+        
+    }
+
+    .exl-perspective-card-body {
+        padding: 14px 16px 16px;
+    }
+
+    .exl-perspective-card h3 {
+        font-size: 16px;
+        -webkit-line-clamp: none;
+        line-clamp: none;
+    }
+
+    .exl-perspective-meta .who {
+        font-size: 12px;
+    }
+
+    .exl-perspectives-more-link {
+        justify-content: center !important;
+    }
+
+    .exl-perspectives-more {
+        margin-top: 26px;
+        font-size: 12px;
+    }
+}

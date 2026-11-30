@@ -1,0 +1,599 @@
+.experience-pathways {
+    background: linear-gradient(150deg, #FEF7F4 20.42%, #D9CFC8 47.75%);
+    color: #183453;
+    overflow-x: clip;
+    padding: 60px 0;
+}
+
+.experience-pathways__container {
+    margin: 0 auto;
+    width: min(1312px, calc(100% - 112px));
+}
+
+.experience-pathways__header {
+    margin-bottom: 27px;
+}
+
+.experience-pathways__accent {
+    background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+    display: block;
+    height: 4px;
+    margin-bottom: 24px;
+    width: 115px;
+}
+
+.experience-pathways__title {
+    max-width: 650px;
+    margin: 0 0 24px;
+    color: #172F50;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    text-transform: uppercase;
+}
+
+.experience-pathways__title span {
+    color: #f74d0c;
+}
+
+.experience-pathways__header>p {
+    color: #27364A;
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: -0.24px;
+    line-height: 28px;
+    margin: 0;
+}
+
+.experience-pathways__tabs {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 15px;
+    margin: 0 0 32px !important;
+    overflow-x: auto;
+    padding-bottom: 0 !important;
+    scrollbar-width: none;
+}
+
+.experience-pathways__tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.experience-pathways__tabs .nav-item {
+    flex: 0 0 auto;
+}
+
+.experience-pathways__tabs .nav-link {
+    border-radius: 999px;
+    border: 1px solid #384D6A;
+    color: #384D6A;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    height: 36px;
+    padding: 0 24px;
+    text-transform: uppercase;
+    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+    white-space: nowrap;
+}
+
+.experience-pathways__tabs .nav-link:hover,
+.experience-pathways__tabs .nav-link:focus-visible {
+    border-color: #f74d0c;
+}
+
+.experience-pathways__tabs .nav-link.active {
+    border-color: transparent;
+    color: var(--exl-white);
+    background: linear-gradient(72deg, #F74D0C 20.4%, #FFA82B 163.56%);
+}
+
+.experience-pathways__tabs .nav-link:focus-visible {
+    outline: 2px solid #183453;
+    outline-offset: 3px;
+}
+
+.experience-pathways__rule {
+    background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+    height: 1px;
+    margin-bottom: 32px;
+}
+
+.experience-pathways__surface {
+    margin-right: -56px;
+    overflow: visible;
+    width: calc(100vw - max(56px, (100vw - 1312px) / 2));
+    background: linear-gradient(94deg, #FEF7F4 -3.93%, #D9CFC8 91.6%);
+    border-radius: 14px;
+    padding: 32px 0 32px 40px;
+}
+
+.experience-pathways__panel {
+    display: flex;
+    min-width: 0;
+    align-items: stretch;
+    gap: 33px;
+}
+
+.experience-pathways__intro {
+    display: flex;
+    flex: 0 0 27%;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px 0;
+}
+
+.experience-pathways__intro h3 {
+    color: #172F50;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 0 0 24px;
+    max-width: 330px;
+    text-transform: uppercase;
+}
+
+.experience-pathways__intro p {
+    color: #27364A;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 18px;
+    margin: 0 0 32px;
+    max-width: 335px;
+}
+
+.experience-pathways__cta {
+    align-items: center;
+    background: transparent;
+    border-radius: 24px;
+    border: 1.131px solid #FB4E0B;
+    color: #FB4E0B;
+    display: inline-flex;
+    font-size: 14px;
+    font-weight: 500;
+    height: 36px;
+    justify-content: center;
+    padding: 0 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 160ms ease, background-color 160ms ease;
+    width: fit-content;
+}
+
+.experience-pathways__cta:hover,
+.experience-pathways__cta:focus-visible {
+    color: var(--exl-white);
+    background: #f74d0c;
+}
+
+.experience-pathways__carousel-column {
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.experience-pathways__carousel-window {
+    overflow: hidden;
+}
+
+.experience-pathways__carousel {
+    min-width: 0;
+}
+
+.experience-pathways__card {
+    width: 284px;
+    margin-right: 20px;
+    overflow: hidden;
+    border-radius: 11px;
+    background: var(--exl-white);
+    box-shadow: 0 2px 8px rgb(25 42 62 / 8%);
+}
+
+.experience-pathways__card-image {
+    position: relative;
+    height: 212px;
+    overflow: hidden;
+    background: #d8e0e7;
+}
+
+.experience-pathways__card-image .field,
+.experience-pathways__card-image .field__item {
+    height: 100%;
+}
+
+.experience-pathways__card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 250ms ease;
+}
+
+.experience-pathways__card:hover .experience-pathways__card-image img {
+    transform: scale(1.035);
+}
+
+.experience-pathways__date {
+    align-items: center;
+    background: var(--exl-white);
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 12%);
+    color: #f74d0c;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 0.92;
+    min-height: 72px;
+    position: absolute;
+    right: 10px;
+    text-align: center;
+    top: 10px;
+    width: 60px;
+}
+
+.experience-pathways__date strong {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+}
+
+.experience-pathways__date span {
+    color: #172F50;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;
+    margin-top: 3px;
+}
+
+.experience-pathways__card-copy {
+    padding: 20px;
+}
+
+.experience-pathways__card-title {
+    color: #001632;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 22px;
+    margin: 0 0 18px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.experience-pathways__metadata {
+    align-items: center;
+    color: #64768C;
+    display: flex;
+    font-size: 12px;
+    font-weight: 400;
+    gap: 15px;
+    line-height: 12px;
+    text-transform: uppercase;
+}
+
+.experience-pathways__metadata span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.experience-pathways__metadata svg {
+    width: 16px;
+    height: 16px;
+}
+
+.experience-pathways__details {
+    color: #FB4E0B;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;
+    margin-top: 24px;
+    text-transform: uppercase;
+}
+
+.experience-pathways__details svg {
+    transition: transform 450ms ease;
+    transform: translateX(0);
+}
+
+.experience-pathways__details:hover svg {
+    transition: transform 450ms ease;
+    transform: translateX(2px);
+}
+
+.experience-pathways__controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 21px 36px 0 17px;
+}
+
+.experience-pathways__progress {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.experience-pathways__progress button {
+    background: #384D6A;
+    border: 0;
+    cursor: pointer;
+    height: 1.5px;
+    padding: 0;
+    position: relative;
+    transition: background-color 160ms ease;
+    width: 85px;
+}
+
+.experience-pathways__progress button::before {
+    content: "";
+    inset: -12px 0;
+    position: absolute;
+}
+
+.experience-pathways__progress button[aria-current="true"] {
+    background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+}
+
+.experience-pathways__arrows {
+    display: flex;
+    gap: 14px;
+}
+
+.experience-pathways__arrow {
+    background: transparent;
+    border-radius: 50%;
+    border: 1px solid #FB4E0B;
+    color: #FB4E0B;
+    cursor: pointer;
+    display: grid;
+    height: 22px;
+    padding: 0;
+    place-items: center;
+    transition: color 160ms ease, background-color 160ms ease;
+    width: 22px;
+}
+
+.experience-pathways__arrow svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.7;
+}
+
+.experience-pathways__arrow:hover:not(:disabled),
+.experience-pathways__arrow:focus-visible {
+    background: #FB4E0B;
+    color: var(--exl-white);
+}
+
+.experience-pathways__arrow:disabled {
+    cursor: default;
+    opacity: 0.5;
+}
+
+.experience-pathways__arrow:focus-visible,
+.experience-pathways__progress button:focus-visible {
+    outline: 2px solid #183453;
+    outline-offset: 3px;
+}
+
+@media (min-width: 1424px) {
+    .experience-pathways__surface {
+        margin-right: calc((1312px - 100vw) / 2);
+    }
+}
+
+@media (min-width: 1199.98px) and (max-width: 1439.98px) {
+    .experience-pathways__title {
+        font-size: 40px;
+    }
+
+    .experience-pathways__title span {
+        color: #f74d0c;
+    }
+
+    .experience-pathways__header>p {
+        font-size: 23px;
+        line-height: 28px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .experience-pathways {
+        padding: 44px 0;
+    }
+
+    .experience-pathways__container {
+        margin: 0 20px;
+        width: auto;
+    }
+
+    .experience-pathways__header {
+        margin-bottom: 27px;
+    }
+
+    .experience-pathways__accent {
+        height: 2px;
+        margin-bottom: 20px;
+        width: 68px;
+    }
+
+    .experience-pathways__title {
+        max-width: 470px;
+        margin-bottom: 28px;
+        font-size: 40px;
+        line-height: 1.01;
+    }
+
+    .experience-pathways__header>p {
+        font-size: 16px;
+        line-height: 18px;
+        max-width: 470px;
+    }
+
+    .experience-pathways__tabs {
+        gap: 10px;
+        margin: 0 -23px 24px;
+        padding: 0 23px;
+    }
+
+    .experience-pathways__tabs .nav-link {
+        font-size: 15px;
+        min-height: inherit;
+        padding: 0 24px;
+    }
+
+    .experience-pathways__rule {
+        margin-bottom: 24px;
+    }
+
+    .experience-pathways__surface {
+        margin-right: 0;
+        overflow: visible;
+        padding: 0;
+        border-radius: 0;
+        background: transparent;
+        width: auto;
+    }
+
+    .experience-pathways__panel {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .experience-pathways__intro {
+        background: rgba(254, 247, 244, 0.60);
+        border-radius: 14px;
+        flex: 0 0 auto;
+        padding: 20px;
+    }
+
+    .experience-pathways__intro h3 {
+        margin-bottom: 26px;
+        font-size: 30px;
+        line-height: 1.08;
+    }
+
+    .experience-pathways__intro p {
+        margin-bottom: 27px;
+        font-size: 20px;
+    }
+
+    .experience-pathways__cta {
+        font-size: 14px;
+        min-height: inherit;
+        padding: 0 20px;
+        width: max-content;
+    }
+
+    .experience-pathways__carousel-column {
+       margin-right: -20px;
+    }
+
+    .experience-pathways__carousel-window {
+        overflow: hidden;
+    }
+
+    .experience-pathways__card {
+        width: calc(100vw - 50px);
+        margin-right: 16px;
+        border-radius: 14px;
+    }
+
+    .experience-pathways__card-image {
+        height: 144px;
+    }
+
+    .experience-pathways__date {
+        height: 58px;
+        left: 16px;
+        min-height: inherit;
+        padding: 8px 10px;
+        right: auto;
+        width: 49px;
+    }
+
+    .experience-pathways__date strong {
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 30px;
+    }
+
+    .experience-pathways__date span {
+        font-size: 14px;
+        line-height: 16px;
+    }
+
+    .experience-pathways__card-copy {
+        padding: 20px;
+    }
+
+    .experience-pathways__card-title {
+        font-size: 18px;
+        line-height: 18px;
+        margin-bottom: 10px;
+        min-height: 0;
+    }
+
+    .experience-pathways__metadata {
+        font-size: 12px;
+        gap: 16px;
+    }
+
+    .experience-pathways__details {
+        font-size: 12px;
+        margin-top: 22px;
+    }
+
+    .experience-pathways__controls {
+        justify-content: flex-start;
+        padding: 31px 0 0;
+    }
+
+    .experience-pathways__progress {
+        gap: 15px;
+    }
+
+    .experience-pathways__progress button {
+        height: 2px;
+        width: 28px;
+    }
+
+    .experience-pathways__arrows {
+        display: none;
+    }
+}
+
+@media (max-width: 575px) {
+    .experience-pathways__title {
+        font-size: 36px;
+        line-height: 30px;
+        margin-bottom: 24px;
+    }
+
+    .experience-pathways__tabs .nav-link {
+        padding-right: 23px;
+        padding-left: 23px;
+    }
+
+    .experience-pathways__intro {
+        padding-right: 22px;
+        padding-left: 22px;
+    }
+
+    .experience-pathways__intro h3 {
+        font-size: 24px;
+        line-height: 28px;
+        margin-bottom: 20px;
+    }
+
+    .experience-pathways__intro p {
+        font-size: 16px;
+    }
+}

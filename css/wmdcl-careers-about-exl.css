@@ -1,0 +1,174 @@
+.exl-about-overview {
+  background: var(--Gradients-Navy-to-Slate-Blue, linear-gradient(90deg, #001632 0%, var(--colour-Primary-Blue-500, #172F50) 50%, #384D6A 100%));
+  color: var(--exl-white);
+  isolation: isolate;
+  overflow: hidden;
+  padding: 60px 0;
+  position: relative;
+}
+
+.exl-about-overview::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("../images/industry-section-bg.png") right center / auto 100% no-repeat;
+  content: "";
+  opacity: 0.95;
+}
+
+.exl-about-overview__container {
+  width: min(100% - 9.5%, 1730px);
+  padding: 0;
+}
+
+.exl-about-overview__title {
+  color: var(--exl-white);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 38px;
+  margin: 0 0 48px;
+  text-transform: uppercase;
+}
+
+.exl-about-overview__title span {
+  color: #f74d0c;
+}
+
+.exl-about-overview__grid {
+  --bs-gutter-x: 32px;
+  --bs-gutter-y: 32px;
+}
+
+.exl-about-overview__card {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  background: rgb(208 222 237 / 7%);
+  border-radius: 14px;
+  border: 1px solid rgb(191 208 224 / 25%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 8%), 0 8px 30px rgb(0 0 0 / 8%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  width: 100%;
+}
+
+.exl-about-overview__card img {
+  max-height: 28px;
+  max-width: max-content;
+}
+
+.exl-about-overview__icon {
+  display: block;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  color: #ff500a;
+}
+
+.exl-about-overview__card-title {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--exl-white);
+  display: -webkit-box;
+  font-size: 24px;
+  font-weight: 700;
+  line-clamp: 2;
+  line-height: 28px;
+  margin-bottom: 0;
+  max-width: 110px;
+  overflow: hidden;
+}
+
+.exl-about-overview__card p {
+  color: var(--exl-white);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 18px;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 991.98px) {
+  .exl-about-overview {
+    background: linear-gradient(112deg, #061a33 0%, #102846 51%, #2b425e 100%);
+    padding: 44px 0;
+  }
+
+  .exl-about-overview::before {
+    background-position: center center;
+    background: url(../images/industry-section-bg.png) center right / 100% 40% no-repeat;
+    opacity: 0.5;
+  }
+
+  .exl-about-overview__container {
+    width: auto;
+    margin: 0 5%;
+  }
+
+  .exl-about-overview__title {
+    max-width: 620px;
+    margin-bottom: 43px;
+    font-size: 54px;
+    line-height: 0.96;
+  }
+
+  .exl-about-overview__grid {
+    --bs-gutter-x: 0;
+    --bs-gutter-y: 24px;
+  }
+
+  .exl-about-overview__card {
+    background: rgba(56, 77, 106, 0.20);
+    border-radius: 14px;
+    gap: 6px;
+    padding: 20px;
+  }
+
+  .exl-about-overview__icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 16px;
+  }
+
+  .exl-about-overview__card-title {
+    max-width: none;
+    margin-bottom: 12px;
+    font-size: 36px;
+    line-height: 1;
+  }
+
+  .exl-about-overview__card p {
+    font-size: 16px;
+    line-height: 18px;
+    max-width: 530px;
+    text-overflow: inherit;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 400px) {
+  .exl-about-overview__container {
+    margin-right: 20px;
+    margin-left: 20px;
+  }
+
+  .exl-about-overview__title {
+    font-size: 36px;
+    line-height: 30px;
+    margin-bottom: 24px;
+  }
+
+  .exl-about-overview__card {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .exl-about-overview__card-title {
+    font-size: 24px;
+    line-height: 28px;
+    margin-bottom: 0;
+  }
+}

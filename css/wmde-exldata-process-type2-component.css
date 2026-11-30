@@ -1,0 +1,13 @@
+.wm-process-step-card{
+    height: 462px !important;
+    border:0 !important;
+}
+.wm-modules-showcase__title span{
+    display: inline-block !important;
+}
+
+@media (max-width: 767.98px) {
+    .wm-process-step-type2-dots{
+        height:0px !important;
+    }
+}

@@ -1,0 +1,239 @@
+/* event-section */
+.event-section {
+  background: linear-gradient(89.97deg, #fef7f4 0.01%, #d9cfc8 99.96%);
+  padding: 60px 0 30px;
+}
+
+.event-section .container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+@media (min-width: 992px)  {
+  .event-section .container {
+    padding: 0 64px;
+  }
+}
+
+.event-section .recognition-hero-title {
+  font-size: 44px;
+  margin-bottom: 10px;
+  color: #172f50;
+}
+.event-section .recognition-hero-title span {
+  color: #fb4e0b;
+}
+.event-section .recognition-hero-copy:before {
+  margin-bottom: 15px;
+}
+.event-section .event-layout {
+  margin-top: 20px;
+}
+
+/* Left booth card */
+.event-section .booth-card {
+  display: flex;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #384d6a;
+  box-shadow: 0 2px 8px rgba(27, 44, 65, 0.08);
+}
+
+.event-section .booth-image {
+  width: 60%;
+  min-width: 0;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.event-section .booth-info {
+  width: 40%;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.event-section .info-label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #b8c5cd;
+  margin-bottom: 5px;
+}
+
+.event-section .booth-number {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.event-section .booth-location {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.event-section .team-avatars {
+  display: flex;
+  align-items: center;
+  margin: 7px 0 5px;
+}
+
+.event-section .team-avatars img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fef7f4;
+  margin-right: -6px;
+}
+
+.event-section .team-description {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0;
+  color: #f2f5f9;
+}
+
+/* Right content */
+.event-section .expect-section {
+  padding: 25px 25px 0;
+}
+
+.event-section .expect-title {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  color: #172f50;
+}
+
+.event-section .expect-description {
+  font-size: 16px;
+  line-height: 1.45;
+  color: #27364a;
+  margin-bottom: 16px;
+  font-weight: 300;
+}
+
+.event-section .expect-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.event-section .expect-list li {
+  position: relative;
+    padding: 5px 7px 5px 24px !important;
+    margin-bottom: 12px !important;
+    background: #d9cfc8;
+    border-radius: 2px;
+    color: #27364a;
+    font-size: 16px !important;
+    font-weight: 500;
+    line-height: 1.25 !important;
+}
+
+.event-section .expect-list li::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background-color: #27364a;
+  transform: translateY(-50%);
+}
+
+/* Responsive styles */
+@media (max-width: 767.98px) {
+  .event-section {
+    padding: 32px 0 24px;
+  }
+
+  .event-section .recognition-hero-title {
+    font-size: 36px;
+  }
+  .event-section .event-layout {
+    padding: 0;
+  }
+
+  .event-section .booth-card {
+    height: 220px;
+  }
+
+  .event-section .booth-image {
+    width: 55%;
+  }
+
+  .event-section .booth-info {
+    width: 45%;
+    padding: 18px 14px;
+  }
+
+  .event-section .info-label {
+    font-size: 9px;
+  }
+
+  .event-section .booth-number {
+    font-size: 26px;
+  }
+
+  .event-section .booth-location,
+  .event-section .team-description {
+    font-size: 9px;
+  }
+
+  .event-section .team-avatars img {
+    width: 25px;
+    height: 25px;
+  }
+
+  .event-section .expect-section {
+    padding: 25px 4px 0;
+  }
+
+  .event-section .expect-title {
+    font-size: 22px;
+  }
+
+  .event-section .expect-description {
+    font-size: 12px;
+  }
+
+  .event-section .expect-list li {
+    padding: 9px 10px 9px 16px;
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+
+  .event-section .expect-list li::before {
+    left: 7px;
+    width: 4px;
+    height: 4px;
+  }
+}
+
+@media (max-width: 767px) and (orientation: portrait) {
+  .event-section .booth-image {
+    width: 100%;
+    max-height: 250px;
+  }
+  .event-section .booth-card {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .event-section .booth-info {
+    width: 100%;
+  }
+
+  .event-section .booth-number {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,395 @@
+.awards-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 60px 0;
+  background: #001632;
+  color: #fff;
+  letter-spacing: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.awards-hero::before,
+.awards-hero::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.awards-hero::before {
+  width: 2756px;
+  height: 1551px;
+  left: 50%;
+  top: calc(50% - 207.5px);
+  transform: translate(-50%, -50%);
+  /* background: url("../images/awards/hero-background.png") center / cover no-repeat; */
+  filter: blur(25.4px);
+}
+
+.awards-hero::after {
+  inset: 0;
+  background: radial-gradient(ellipse 740px 318px at 50% 77%, rgba(0, 77, 182, .21), rgba(0, 22, 50, .21));
+  filter: blur(15.9px);
+}
+
+.awards-hero__container {
+  position: relative;
+  z-index: 1;
+  max-width: 1440px;
+  padding: 0 68px;
+}
+
+.awards-hero__accent {
+  width: 126px;
+  height: 5px;
+  margin: 0 auto 48px;
+  background: linear-gradient(90deg, #f74d0c, #ffa82b);
+}
+
+.awards-hero__header h1 {
+  margin: 0 0 12px;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 52px;
+  text-transform: uppercase;
+}
+
+.awards-hero__header h1 span {
+  color: #fb4e0b;
+}
+
+.awards-hero__header p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 22px;
+}
+
+.awards-hero__slider {
+  --bs-gutter-x: 12px;
+  align-items: center;
+  max-width: 1178.3px;
+  margin: 60px auto 0;
+}
+
+.awards-hero__award {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  opacity: .8;
+}
+
+.awards-hero__art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 194px;
+  height: 160px;
+  margin-bottom: 24px;
+}
+
+.awards-hero__sparkles {
+  position: absolute;
+  width: 157.03px;
+  height: 161.9px;
+  top: -29.5px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.awards-hero__wreath {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: none;
+  transform: translate(-50%, -50%);
+}
+
+.awards-hero__logo {
+  position: absolute;
+  display: block;
+}
+
+.awards-hero__logo--time {
+  width: 81.268px;
+  height: 28px;
+  background: #fff;
+  mask: url("../images/awards/time-logo.png") center / contain no-repeat;
+  top: 66px;
+}
+
+.awards-hero__logo--newsweek {
+  width: 150.75px;
+  height: 24px;
+  background: #fff;
+  mask: url("../images/awards/newsweek-logo.png") center / contain no-repeat;
+  top: 89.66px;
+}
+
+.awards-hero__logo--ft {
+  width: 148.8px;
+  height: 12.065px;
+  top: 73.963px;
+}
+
+.awards-hero__year {
+  margin-bottom: -12px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 60px;
+  color: transparent;
+  /* background: url("../images/awards/year-texture.png") center / cover no-repeat; */
+  opacity: 0.7;
+  background: linear-gradient(180deg, #FFF 18.33%, #000 78.33%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.awards-hero__award h2 {
+  margin: 0 0 24px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  min-height: 56px;
+}
+
+.awards-hero__link,
+.awards-hero__link:hover {
+  display: inline-flex;
+  align-items: center;
+  color: #fb4e0b;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 18px;
+  text-decoration: none;
+  text-underline-offset: 2px;
+  text-transform: uppercase;
+}
+
+.awards-hero__link:focus-visible {
+  outline: 2px solid #ffa82b;
+  outline-offset: 5px;
+}
+
+.awards-hero__award--ft .awards-hero__art {
+  width: 193px;
+}
+
+.awards-hero__award--featured {
+  opacity: 1;
+}
+
+.awards-hero__award--featured .awards-hero__art {
+  width: 266px;
+  height: 220px;
+}
+
+.awards-hero__award--featured .awards-hero__sparkles {
+  width: 196px;
+  height: 202px;
+  top: -24px;
+}
+
+.awards-hero__award--featured .awards-hero__year {
+  font-size: 60px;
+}
+
+.awards-hero__award--featured h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+@media (max-width: 767.98px) {
+  .awards-hero {
+    padding: 40px 0;
+    background: #010a1b;
+  }
+
+  .awards-hero::before {
+    width: 874px;
+    height: 689px;
+    left: calc(50% - 14.5px);
+    top: calc(50% - 127.72px);
+    /* background-image: url("../images/awards/hero-background-mobile.png"); */
+  }
+
+  .awards-hero::after {
+    background: radial-gradient(ellipse 105px 134px at 49% 66%, rgba(0, 97, 232, .21), rgba(0, 22, 50, .21));
+  }
+
+  .awards-hero__container {
+    padding: 0 20px;
+  }
+
+  .awards-hero__accent {
+    width: 68px;
+    height: 2px;
+    margin-bottom: 32px;
+  }
+
+  .awards-hero__header h1 {
+    font-size: 44px;
+    line-height: 36px;
+  }
+
+  .awards-hero__header p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .awards-hero__slider {
+    display: block;
+    margin: 48px 0 0;
+    overflow: visible;
+  }
+
+  .awards-hero__slider .slick-list {
+    overflow: visible;
+  }
+
+  .awards-hero__slide {
+    width: 217px;
+    padding: 0;
+  }
+
+  .awards-hero__award {
+    width: 226.835px;
+    min-height: 269px;
+    margin: 0 auto;
+    opacity: .6;
+    filter: blur(2px);
+    transform: scale(.875);
+    transition: transform .35s, opacity .35s, filter .35s;
+  }
+
+  .slick-center .awards-hero__award {
+    opacity: 1;
+    filter: none;
+    transform: scale(1);
+  }
+
+  .awards-hero__art,
+  .awards-hero__award--ft .awards-hero__art,
+  .awards-hero__award--featured .awards-hero__art {
+    width: 188.557px;
+    height: 155.949px;
+    margin-bottom: 12px;
+  }
+
+  .awards-hero__wreath {
+    transform: translate(-50%, -50%) scale(.70886);
+  }
+
+  .awards-hero__award:not(.awards-hero__award--featured) .awards-hero__wreath {
+    transform: translate(-50%, -50%) scale(.81);
+  }
+
+  .slick-center .awards-hero__award:not(.awards-hero__award--featured) .awards-hero__wreath {
+    transform: translate(-50%, -50%) scale(.972);
+  }
+
+  .awards-hero__slide:not(.slick-center) .awards-hero__award:not(.awards-hero__award--featured) .awards-hero__logo {
+    transform: scale(.81);
+  }
+
+  .awards-hero__sparkles,
+  .awards-hero__award--featured .awards-hero__sparkles {
+    width: 138.937px;
+    height: 143.19px;
+    top: -17.01px;
+  }
+
+  .awards-hero__logo--newsweek {
+    width: 106.861px;
+    height: 17.013px;
+    top: 63.557px;
+  }
+
+  .awards-hero__logo--time {
+    top: 64px;
+  }
+
+  .awards-hero__logo--ft {
+    top: 72px;
+  }
+
+  .awards-hero__year,
+  .awards-hero__award--featured .awards-hero__year {
+    margin-bottom: -8.506px;
+    font-size: 42.532px;
+    line-height: 42.532px;
+  }
+
+  /* .awards-hero__award--featured .awards-hero__year {
+    background-image: url("../images/awards/year-texture-mobile.png");
+  } */
+
+  .awards-hero__award h2,
+  .awards-hero__award--featured h2 {
+    margin-bottom: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 18px;
+    min-height: auto;
+  }
+
+  .awards-hero__link,
+  .awards-hero__link:hover {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .awards-hero__award--featured .awards-hero__link img {
+    width: 9.474px;
+    height: 12px;
+  }
+
+  .awards-hero__slider .slick-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 !important;
+    margin: 48px 0 0 !important;
+    list-style: none !important;
+  }
+
+  .awards-hero__slider .slick-dots li {
+    height: 6px;
+    list-style-type: none !important;
+  }
+
+  .awards-hero__slider .slick-dots button {
+    display: block;
+    width: 28px;
+    height: 6px;
+    padding: 0;
+    border: 0;
+    background: linear-gradient(#384d6a, #384d6a) center / 100% 2px no-repeat;
+    color: transparent;
+    font-size: 0;
+  }
+
+  .awards-hero__slider .slick-dots .slick-active button {
+    background-image: linear-gradient(#fb4e0b, #fb4e0b);
+  }
+
+  .awards-hero__slider .slick-dots button::before {
+    display: none !important;
+    opacity: 0 !important;
+  }
+}
+
+@media (max-width: 359.98px) {
+  .awards-hero__header h1 {
+    font-size: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .awards-hero__award {
+    transition: none;
+  }
+}

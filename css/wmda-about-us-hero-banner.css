@@ -1,0 +1,310 @@
+.we-are-exl-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 32px 68px 60px;
+    background: #001632;
+    color: var(--exl-white);
+    letter-spacing: 0;
+}
+
+.we-are-exl-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1304px;
+    padding: 0;
+}
+
+.we-are-exl-rays {
+    position: absolute;
+    z-index: -1;
+    top: -103px;
+    right: -296px;
+    width: 1200px;
+    height: 800px;
+    transform: scaleY(-1);
+    mix-blend-mode: screen;
+    background: linear-gradient(rgba(0, 0, 0, 0.66), rgba(0, 0, 0, 0.66)),
+        url("../images/we-are-exl-rays.png") center / cover no-repeat;
+    pointer-events: none;
+}
+
+.we-are-exl-glow {
+    position: absolute;
+    z-index: -1;
+    right: 278.55px;
+    bottom: -24.95px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1222.864px;
+    height: 1635.323px;
+    mix-blend-mode: lighten;
+    pointer-events: none;
+}
+
+.we-are-exl-glow img {
+    position: absolute;
+    width: 1461.198px;
+    max-width: none;
+    height: 891.43px;
+    transform: rotate(75.79deg);
+    object-fit: cover;
+    opacity: 0.504;
+    filter: blur(15px);
+}
+
+.we-are-exl-breadcrumb {
+    margin-bottom: 60px;
+    font-size: 16px;
+    line-height: 21px;
+}
+
+.we-are-exl-breadcrumb ol {
+    gap: 8px;
+}
+
+.we-are-exl-breadcrumb li {
+    gap: 4px;
+}
+
+.we-are-exl-breadcrumb a {
+    color: #a6a7b2;
+    font-weight: 300;
+}
+
+.we-are-exl-breadcrumb a:hover,
+.we-are-exl-breadcrumb a:focus-visible {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.we-are-exl-intro::before {
+    display: block;
+    width: 126px;
+    height: 5px;
+    margin-bottom: 48px;
+    background: linear-gradient(90deg, #f74d0c, #ffa82b);
+    content: "";
+}
+
+.we-are-exl-title {
+    margin: 0 0 24px;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 52px;
+    text-transform: uppercase;
+}
+
+.we-are-exl-title span,
+.we-are-exl-copy h2 span {
+    color: var(--exl-primary);
+}
+
+.we-are-exl-intro > p {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 28px;
+}
+
+.we-are-exl-panel {
+    width: calc(100% + 7px);
+    margin-top: 60px;
+    padding: 60px 68px;
+    border-radius: 14px;
+    background: linear-gradient(112deg, rgba(0, 22, 50, 0.2) 57%,
+        rgba(23, 47, 80, 0.2) 23%, rgba(56, 77, 106, 0.2) 103%);
+    box-shadow: inset 1px 1px 2px rgba(184, 197, 205, 0.4),
+        inset -1px -1px 2px rgba(184, 197, 205, 0.18);
+}
+
+.we-are-exl-overview {
+    --bs-gutter-x: 60px;
+    --bs-gutter-y: 32px;
+}
+
+.we-are-exl-media-column {
+    width: calc(54.8085% + 27.115px);
+}
+
+.we-are-exl-media {
+    display: block;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.we-are-exl-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.we-are-exl-copy h2 {
+    margin: 0 0 32px;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    text-transform: uppercase;
+}
+
+.we-are-exl-description {
+    color: #b8c5cd;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 18px;
+}
+
+.we-are-exl-description p {
+    margin: 0 0 18px;
+}
+
+.we-are-exl-description p:last-child {
+    margin-bottom: 0;
+}
+
+.we-are-exl-kpis {
+    --bs-gutter-x: 24px;
+    --bs-gutter-y: 24px;
+    margin-top: 16px;
+}
+
+.we-are-exl-kpi {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    min-height: 208px;
+    padding: 24px;
+    border-radius: 14px;
+    background: rgba(56, 77, 106, 0.2);
+    box-shadow: inset 1px 1px 2px rgba(184, 197, 205, 0.4),
+        inset -1px -1px 2px rgba(184, 197, 205, 0.18);
+}
+
+.we-are-exl-kpi h3 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 30px;
+}
+
+.we-are-exl-kpi p {
+    margin: 0;
+    color: #b8c5cd;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 18px;
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .we-are-exl-section {
+        padding-right: 40px;
+        padding-left: 40px;
+    }
+
+    .we-are-exl-panel {
+        padding: 40px 32px;
+    }
+
+    .we-are-exl-overview {
+        --bs-gutter-x: 32px;
+    }
+
+    .we-are-exl-media-column {
+        width: 54%;
+    }
+
+    .we-are-exl-copy h2 {
+        font-size: 36px;
+        line-height: 32px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .we-are-exl-section {
+        padding: 44px 20px;
+    }
+
+    .we-are-exl-rays {
+        top: -153px;
+        width: 689px;
+        height: 459px;
+    }
+
+    .we-are-exl-glow {
+        display: none;
+    }
+
+    .we-are-exl-intro::before {
+        width: 68px;
+        height: 2px;
+        margin-bottom: 32px;
+    }
+
+    .we-are-exl-title {
+        margin-bottom: 12px;
+        font-size: 44px;
+        line-height: 36px;
+    }
+
+    .we-are-exl-intro > p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .we-are-exl-panel {
+        width: 100%;
+        margin-top: 32px;
+        padding: 0;
+        border-radius: 0;
+        background: none;
+        box-shadow: none;
+    }
+
+    .we-are-exl-media-column {
+        width: 100%;
+    }
+
+    .we-are-exl-media {
+        position: relative;
+        height: 230px;
+    }
+
+    .we-are-exl-media::after {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.2);
+        content: "";
+    }
+
+    .we-are-exl-copy h2 {
+        margin-bottom: 20px;
+        font-size: 36px;
+        line-height: 30px;
+    }
+
+    .we-are-exl-description {
+        font-size: 16px;
+    }
+
+    .we-are-exl-kpis {
+        margin-top: 8px;
+    }
+
+    .we-are-exl-kpi {
+        gap: 6px;
+        min-height: 0;
+        padding: 20px 16px;
+    }
+
+    .we-are-exl-kpi p {
+        font-size: 14px;
+        line-height: 16px;
+    }
+}
+.we-are-card-icon {
+	width: 50px;
+	height: 50px;
+}

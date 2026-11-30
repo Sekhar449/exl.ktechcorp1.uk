@@ -1,0 +1,147 @@
+.people-at-core {
+  position: relative;
+  overflow: hidden;
+  min-height: 398px;
+  padding: 60px 64px;
+  color: #172f50;
+  background: #f5f1ed;
+  letter-spacing: 0;
+  background-size: cover;
+}
+
+.people-at-core__visuals {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.people-at-core__background {
+  position: absolute;
+  top: -6.12%;
+  left: 0;
+  width: 100%;
+  height: 180.9%;
+  max-width: none;
+}
+
+.people-at-core__trails-right {
+  position: absolute;
+  top: -30px;
+  left: calc(50% + 137px);
+  width: 773px;
+  height: 515px;
+  max-width: none;
+  mix-blend-mode: plus-lighter;
+  opacity: .8;
+}
+
+.people-at-core__trails-left {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: -266px;
+  left: calc(50% - 1024px);
+  width: 787.668px;
+  height: 683.479px;
+  mix-blend-mode: plus-lighter;
+}
+
+.people-at-core__trails-left img {
+  width: 662px;
+  height: 442px;
+  max-width: none;
+  transform: rotate(-154.56deg);
+}
+
+.people-at-core__glow {
+  position: absolute;
+  top: 252px;
+  left: calc(50% - 630.5px);
+  width: 543px;
+  height: 329px;
+  transform: translateX(-50%);
+}
+
+.people-at-core__glow img {
+  position: absolute;
+  top: -200px;
+  left: -200px;
+  max-width: none;
+}
+
+.people-at-core__content {
+  position: relative;
+  max-width: 1312px;
+  padding: 0;
+}
+
+.people-at-core__accent {
+  width: 115px;
+  height: 4px;
+  margin: 0 auto 24px;
+  background: linear-gradient(90deg, #f74d0c, #ffa82b);
+}
+
+.people-at-core h2 {
+  margin: 0 0 24px;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 38px;
+  text-transform: uppercase;
+}
+
+.people-at-core h2 span {
+  color: #fb4e0b;
+}
+
+.people-at-core p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 22px;
+}
+
+@media (max-width: 767.98px) {
+  .people-at-core {
+    min-height: 337px;
+    padding: 44px 20px;
+  }
+
+  .people-at-core__background {
+    top: -.14%;
+    left: -65.18%;
+    width: 214.48%;
+    height: 125.06%;
+  }
+
+  .people-at-core__trails-left {
+    top: 54.91px;
+    left: calc(50% - 422.38px);
+    width: 581.613px;
+    height: 504.419px;
+  }
+
+  .people-at-core__trails-left img {
+    width: 488.998px;
+    height: 325.999px;
+  }
+
+  .people-at-core__glow {
+    top: 301px;
+    left: calc(50% + 220px);
+  }
+
+  .people-at-core__accent {
+    width: 68px;
+    height: 2px;
+    margin-bottom: 20px;
+  }
+
+  .people-at-core h2 {
+    margin-bottom: 20px;
+    font-size: 36px;
+    line-height: 30px;
+  }
+}

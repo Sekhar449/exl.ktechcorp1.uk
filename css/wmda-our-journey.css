@@ -1,0 +1,182 @@
+/* Values That Pave Our Journey — dark navy, 5 value cards grid, mobile-first */
+.exl-values {
+    background: linear-gradient(90deg, #001632 0%, #172F50 50%, #384D6A 100%);
+    color: var(--exl-white);
+    padding: 60px 0 60px;
+    position: relative;
+}
+
+.exl-values::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 373px;
+    pointer-events: none;
+    height: 480px;
+    background: url(../images/exl-process-bg.png) no-repeat right top / contain;
+}
+
+.exl-values .exl-shell {
+    padding-right: 68px;
+    padding-left: 68px;
+}
+
+.row.exl-values-row>* {
+    margin-top: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.row.exl-values-row {
+    margin-top: 0;
+}
+
+.exl-values-heading {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 0 0 40px;
+    text-transform: uppercase;
+}
+
+.exl-values-heading .accent {
+    color: #ff4b0b;
+}
+
+.exl-values-copy {
+    color: rgba(255, 255, 255, .85);
+    font-size: 24px;
+    font-weight: 300;
+    letter-spacing: -0.24px;
+    line-height: 28px;
+    margin: 0 40px 0 0;
+}
+
+.exl-values-grid {
+    display: grid;
+    gap: 40px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.exl-value-card {
+    align-items: center;
+    background: linear-gradient(90deg, rgba(0, 22, 50, 0.20) 0%, var(--colour-Primary-Blue-500, rgba(23, 47, 80, 0.20)) 50%, rgba(56, 77, 106, 0.20) 100%);
+    border-radius: 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,.15);
+    display: flex;
+    flex-direction: column;
+    height: 180px;
+    justify-content: center;
+    padding: 32px 20px 28px;
+    text-align: center;
+    transition: background .2s ease, border-color .2s ease;
+}
+.exl-value-card img {
+    height: 108px;
+    margin-bottom: 16px;
+    max-width: 100%;
+}
+
+.exl-value-card:hover {
+    border-color: rgba(255,255,255,.3);
+    background: rgba(255,255,255,.06);
+}
+
+.exl-value-card svg {
+    width: 108px;
+    height: 108px;
+    fill: none;
+}
+
+.exl-value-card h3 {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 28px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 1199.98px) {
+    .exl-values .exl-shell {
+        padding-right: 32px;
+        padding-left: 32px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .exl-values-grid {
+        row-gap: 18px;
+    }
+    .exl-values-copy {
+        margin: 0 0 40px 0;
+    }
+    .exl-value-card img {
+        height: 60px;
+        margin-bottom: 16px;
+        width: 60px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .exl-values {
+        padding: 60px 0 60px;
+        overflow: hidden;
+    }
+
+    .exl-values .exl-shell {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .exl-values-heading {
+        font-size: 36px;
+        line-height: 36px;
+        margin-bottom: 40px;
+    }
+
+    .exl-values-copy {
+        font-size: 24px;
+        font-weight: 300;
+        line-height: 28px;
+        margin-bottom: 10px;
+    }
+
+    .exl-values-grid {
+        margin-top: 28px;
+        row-gap: 14px;
+    }
+
+    .exl-value-card {
+        padding: 20px 16px;
+        height: 118px;
+    }
+
+    .exl-value-card svg {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 12px;
+    }
+
+    .exl-value-card h3 {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 18px;
+    }
+
+    .row.exl-values-row {
+        margin: 0;
+    }
+
+    .exl-values::before {
+        right: -50px;
+    }
+
+    .exl-values-grid {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+    }
+}

@@ -1,0 +1,458 @@
+/* ===== Explore Capabilities - Recognition Section ===== */
+.exl-recognition {
+    padding: 56px 0 64px;
+    background: linear-gradient(90deg, #FEF7F4 0.01%, #D9CFC8 99.96%);
+}
+
+.exl-recognition-title {
+    color: #172F50;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 0 auto 40px;
+    max-width: 680px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.exl-recognition-title-accent-bar {
+    background: linear-gradient(90deg, #f26a22 0%, #f9a03f 100%);
+    height: 4px;
+    margin: 0 auto 28px;
+    width: 68px;
+}
+
+/* Filters */
+.exl-recognition-filters {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.exl-filter-group {
+    align-items: center;
+    background: rgba(217, 207, 200, 0.70);
+    border-radius: 12px;
+    border: 1px solid #FB4E0B;
+    display: flex;
+    gap: 4px;
+    height: 40px;
+    min-width: 200px;
+    padding: 6px 14px;
+    position: relative;
+}
+.exl-filter-group svg {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translate(0%, -50%);
+}
+
+.exl-filter-label {
+    color: #001632;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.exl-filter-select.form-select {
+    background-position: right center;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    color: #001632;
+    font-size: 14px;
+    font-weight: 700;
+    height: auto;
+    padding: 0 20px 0 0;
+}
+.exl-filter-select.form-select:focus {
+    box-shadow: none;
+}
+
+/* Firm filter dropdown button */
+.exl-filter-dropdown-btn {
+    background: transparent;
+    border: 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px 0 0;
+    text-align: left;
+}
+.exl-filter-dropdown-btn:focus {
+    outline: none;
+    box-shadow: none;
+}
+.exl-filter-dropdown-btn .exl-filter-value {
+    color: #001632;
+    font-weight: 700;
+}
+.exl-filter-dropdown-btn svg {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translate(0%, -50%);
+    transition: transform 0.2s ease;
+}
+.exl-filter-dropdown-btn[aria-expanded="true"] svg {
+    transform: translate(0%, -50%) rotate(180deg);
+}
+
+.exl-filter-menu.dropdown-menu {
+    min-width: 100%;
+    border: 1px solid #FB4E0B;
+    border-radius: 10px;
+    padding: 6px;
+    margin-top: 8px;
+}
+.exl-filter-menu .dropdown-item {
+    font-size: 14px;
+    color: #001632;
+    border-radius: 6px;
+    padding: 8px 12px;
+}
+.exl-filter-menu .dropdown-item:hover,
+.exl-filter-menu .dropdown-item.active {
+    background: #FB4E0B;
+    color: #fff;
+}
+
+/* Category pills / tabs */
+.exl-recognition-pills {
+    border-bottom: 1px solid;
+    border-image: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%) 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 48px !important;
+    padding-bottom: 24px !important;
+    margin-left: 0 !important;
+}
+
+.exl-recognition-pills .nav-link {
+    background: transparent;
+    border-radius: 999px;
+    border: 1px solid var(--colour-border-buttons-tabs, #384D6A);
+    color: #384D6A;
+    font-size: 15px;
+    font-weight: 500;
+    height: 34px;
+    padding: 0 24px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.exl-recognition-pills .nav-link.active {
+    background: #e8632c;
+    border-color: #e8632c;
+    color: var(--exl-white);
+}
+
+.exl-recognition-pills .nav-link:hover {
+    color: #e8632c;
+    border-color: #e8632c;
+}
+.exl-recognition-pills .nav-link.active:hover {
+    color: var(--exl-white);
+}
+
+/* Year + list layout */
+.exl-recognition-year-row {
+    align-items: flex-start;
+    display: flex;
+    gap: 32px;
+    margin-bottom: 48px;
+}
+
+.exl-recognition-year {
+    color: #64768C;
+    flex: 0 0 380px;
+    font-size: 100px;
+    font-weight: 700;
+    line-height: 120px;
+    position: sticky;
+    top: 100px;
+}
+
+.exl-recognition-year-muted {
+    color: #64768C;
+    opacity: 0.4;
+}
+
+.exl-recognition-list {
+    flex: 1;
+    min-width: 0;
+}
+
+.exl-recognition-divider {
+    border-bottom: 1px solid;
+    border-image: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%) 1;
+    margin: 48px 0;
+    margin: 48px 0;
+}
+
+/* Accordion overrides */
+.exl-recognition-accordion .accordion-item {
+    border: none;
+    border-radius: 10px;
+    background: #f4f1ee;
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+
+.exl-recognition-accordion .accordion-collapse.collapse, .exl-recognition-accordion .accordion-item .accordion-collapse.collapse.show {
+    background: var(--exl-white);
+}
+
+.exl-recognition-accordion .accordion-button.collapsed {
+    background: #FEF7F4;
+    border-radius: 14px;
+    box-shadow: none;
+    color: #000000;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 22px;
+    padding: 24px 32px;
+}
+
+.exl-recognition-accordion .accordion-button:not(.collapsed) {
+    background: var(--exl-white);
+    box-shadow: none;
+    color: #000000;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 30px;
+    padding: 24px 45px 24px 32px;
+}
+
+.exl-recognition-accordion .accordion-button::after {
+    background-image: none;
+    border-bottom: 2px solid #fb4e0b;
+    border-right: 2px solid #fb4e0b;
+    height: 10px;
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translate(0%, -50%) rotate(45deg);
+    width: 10px;
+}
+
+.exl-recognition-accordion .accordion-button:not(.collapsed)::after {
+    border-color: #111;
+    transform: rotate(225deg) translate(-2px, -2px);
+}
+
+.exl-recognition-accordion .accordion-body {
+    color: #172F50;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 24px;
+    padding: 0 32px 24px 32px;
+}
+
+.exl-recognition-accordion .accordion-body p {
+    margin-bottom: 16px;
+}
+
+.exl-recognition-tags {
+    color: #FB4E0B;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 22px;
+    text-transform: uppercase;
+}
+.exl-tag-firm,
+.exl-tag-cat {
+    color: #FB4E0B;
+}
+.exl-tag-sep {
+    color: #FB4E0B;
+    margin: 0 4px;
+}
+
+.exl-btn-outline-download {
+    align-items: center;
+    border-radius: 24px;
+    border: 1px solid #FB4E0B;
+    color: #FB4E0B;
+    display: flex;
+    font-size: 14px;
+    font-weight: 500;
+    height: 36px;
+    max-width: max-content;
+    padding: 0 20px;
+    text-transform: uppercase;
+}
+.exl-btn-outline-download:hover {
+    background: #FB4E0B;
+    color:var(--exl-white);
+}
+
+.exl-btn-load-more {
+    background: linear-gradient(89deg, #F74D0C 1.1%, #FFA82B 212.29%);
+    border-radius: 999px;
+    border: 1.131px solid var(--Orange, #FB4E0B);
+    color: var(--exl-white);
+    font-size: 16px;
+    font-weight: 700;
+    height: 44px;
+    min-width: 280px;
+    padding: 0 20px;
+    text-transform: uppercase;
+}
+.exl-btn-load-more:hover {
+    color: var(--exl-white);
+    background: linear-gradient(89deg, #FFA82B 1.1%, #F74D0C 200.29%);
+}
+
+.exl-recognition-empty {
+    margin: 100px 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+@media (min-width: 1199.98px) and (max-width: 1399.98px) {
+    .exl-recognition-title {
+        font-size: 42px;
+        line-height: 36px;
+    }
+    .exl-recognition-pills .nav-link {
+        font-size: 13px;
+    }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 767.98px) {
+    .exl-recognition-title-accent-bar {
+        height: 2px;
+        margin: 0 auto 20px;
+    }
+    .exl-recognition {
+        padding: 36px 0 40px;
+    }
+
+    .exl-recognition-title {
+        font-size: 32px;
+        line-height: 30px;
+        margin-bottom: 30px;
+        padding: 0 10px;
+    }
+
+    .exl-recognition-filters {
+        gap: 10px;
+        margin-bottom: 18px;
+        position: relative;
+    }
+
+    .exl-filter-group {
+        min-width: 0;
+        padding: 6px 10px;
+        flex: 1;
+    }
+
+    .exl-recognition-pills {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        margin-bottom: 24px;
+        margin: 0 -20px 24px -20px;
+        overflow-x: auto;
+        padding: 0 20px 24px 20px;
+        scrollbar-width: none;
+        border: 0;
+    }
+    .exl-recognition-filters::after { 
+        border-bottom: 1px solid;
+        border-image: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%) 1;
+        bottom: -80px;
+        content: '';
+        left: 0;
+        position: absolute;
+        width: 100%;
+    }
+    .exl-recognition-pills::-webkit-scrollbar {
+        display: none;
+    }
+
+    .exl-recognition .exl-shell {
+        padding: 0 20px;
+    }
+
+    .exl-recognition-pills .nav-link {
+        font-size: 11px;
+        padding: 7px 14px;
+    }
+
+    .exl-recognition-year-row {
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 32px;
+    }
+
+    .exl-recognition-year {
+        color: #64768C;
+        flex-basis: auto;
+        font-size: 32px;
+        line-height: 32px;
+        position: inherit;
+        top: 0;
+    }
+
+    .exl-recognition-accordion .accordion-button {
+        font-size: 13px;
+        padding: 14px 16px;
+    }
+
+    .exl-recognition-featured .accordion-button {
+        font-size: 15px;
+    }
+
+    .exl-recognition-accordion .accordion-body {
+        padding: 0 24px 24px;
+    }
+    .exl-recognition-accordion .accordion-button:not(.collapsed) {
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 22px;
+        padding: 24px 50px 16px 24px;
+    }
+    .exl-recognition-tags {
+        font-size: 18px;
+        line-height: 18px;
+    }
+    .exl-recognition-accordion .accordion-body {
+        color: #172F50;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 22px;
+    }
+    .exl-recognition-accordion .accordion-button.collapsed {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 18px;
+        padding: 24px 50px 24px 24px;
+    }
+    .exl-btn-outline-download {
+        font-size: 12px;
+    }
+    .exl-recognition-divider {
+        margin: 40px 0;
+    }
+    .exl-recognition-accordion .accordion-item {
+        border-right: 0.125px solid #dedede;
+        border-bottom: 0.125px solid #dfdfdf;
+        border-left: 0.01px solid #d7d7d7;
+    }
+    .exl-btn-load-more {
+        font-size: 14px;
+        height: 36px;
+        min-width: max-content;
+    }
+}

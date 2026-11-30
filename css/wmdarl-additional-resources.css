@@ -1,0 +1,172 @@
+/* Additional Resources section */
+.additional-resources {
+    background: linear-gradient(95deg, #FEF7F4 -0.42%, #D9CFC8 63.2%);
+    padding: 60px 0 60px;
+}
+
+.ar-accent-bar {
+    background: linear-gradient(90deg, #f26a22 0%, #f9a03f 100%);
+    height: 4px;
+    margin-bottom: 28px;
+    width: 150px;
+}
+
+.ar-title {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 0 0 40px;
+}
+
+.ar-navy {
+    color: #24365e;
+}
+
+.ar-orange {
+    color: #f26a22;
+}
+
+.ar-card {
+    background: var(--exl-white);
+    border-radius: 14px;
+    box-shadow: 0 6px 30px rgba(31, 38, 58, 0.06);
+    gap: 20px;
+    height: 100%;
+    padding: 12px 16px 12px 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ar-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 36px rgba(31, 38, 58, 0.12);
+}
+
+.ar-thumb {
+    align-self: stretch;
+    border-radius: 14px;
+    flex: 0 0 110px;
+    height: 110px;
+    overflow: hidden;
+    width: 110px;
+}
+
+.ar-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ar-eyebrow {
+    color: #FB4E0B;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 16px;
+    margin-bottom: 8px;
+}
+
+.ar-eyebrow .ar-sep {
+    color: #FB4E0B;
+    padding: 0 5px;
+}
+
+.ar-desc {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    color: #172F50;
+    display: -webkit-box;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+    overflow: hidden;
+}
+
+.ar-play {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    display: inline-flex;
+    flex: 0 0 auto;
+    height: 40px;
+    justify-content: center;
+    padding: 0;
+    transition: transform 0.25s ease, filter 0.25s ease;
+    width: 40px;
+}
+
+.ar-play:hover {
+    transform: scale(1.08);
+    filter: brightness(1.05);
+}
+
+.ar-play img {
+    width: 20px;
+    height: 20px;
+}
+
+@media (max-width: 991.98px) {
+    .additional-resources {
+        padding: 64px 0;
+    }
+
+    .ar-title {
+        font-size: 36px;
+        line-height: 32px;
+    }
+
+    .ar-desc {
+        font-size: 1.2rem;
+    }
+    .additional-resources .exl-shell {
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .additional-resources {
+        padding: 44px 0 44px;
+    }
+
+    .ar-accent-bar {
+        width: 80px;
+        height: 2px;
+        margin-bottom: 20px;
+    }
+
+    .ar-card {
+        border-radius: 20px;
+        padding: 16px;
+    }
+
+    .ar-thumb {
+        flex-basis: 118px;
+        width: 118px;
+        border-radius: 12px;
+    }
+
+    .ar-eyebrow {
+        font-size: 1rem;
+    }
+
+    .ar-eyebrow .ar-sep {
+        padding: 0 6px;
+    }
+
+    .ar-desc {
+        font-size: 16px;
+    }
+
+    .ar-play {
+        width: 32px;
+        height: 32px;
+    }
+
+    .ar-play img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .row-cols-1>* {
+        margin-top: 16px;
+    }
+}

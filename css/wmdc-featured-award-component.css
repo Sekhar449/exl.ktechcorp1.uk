@@ -1,0 +1,100 @@
+/* two column section css - start */
+    .wm-two-column-section {
+        font-family: "Yantramanav", sans-serif;
+        background: #001632;            
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: left bottom;
+        padding: 60px 0;
+    }
+
+    .wm-two-column-section .panel {
+        border: 1px solid rgba(255, 255, 255, .18);
+        border-radius: 16px;
+        padding: 60px;
+        background: rgba(0, 0, 0, .05);
+    }
+
+    .wm-two-column-section h2 {
+        color: #FEF7F4;
+        font-weight: 700;
+        font-size: 44px;
+        line-height: 38px;
+        text-transform: uppercase;
+        max-width: 650px
+    }
+
+    .wm-two-column-section .lead-copy {
+        color: #B8C5CD;
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: -3%;
+        max-width: 760px;
+        margin-top: 28px
+    }
+
+    .wm-two-column-section .award-card {
+        background: #B8C5CD;
+        border-radius: 16px;
+        padding: 30px;
+        min-height: 226px;
+        transition: transform .25s ease, box-shadow .25s ease;
+        justify-content: flex-end;
+        display: flex;
+        flex-direction: column;
+        margin-left: 25px;
+    }
+
+    .wm-two-column-section .award-card:hover,
+    .wm-two-column-section .award-card:focus-within {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+    }
+
+    .wm-two-column-section .award-brand img {
+        max-width: 201px;
+        height: auto;
+    }
+
+    .wm-two-column-section .award-desc {
+        font-size: 18px;
+        line-height: 22px;
+        font-weight: 300;
+        color: #001632;
+        margin-top: 3rem;
+    }
+
+    .wm-two-column-section a:focus-visible,
+    .wm-two-column-section .award-card:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 4px
+    }
+
+    @media(max-width:991px) {
+        .wm-two-column-section .panel {
+            padding: 30px 14px;
+        }
+
+        .wm-two-column-section .award-card {
+            margin-top: 32px;
+            margin-left: 0;
+        }
+
+        .wm-two-column-section .award-brand {
+            font-size: 3rem;
+        }
+    } 
+    @media(max-width:767.98px) {
+        .wm-two-column-section h2 {
+        font-size: 36px;
+        line-height: 30px;
+    }
+
+    .wm-two-column-section .lead-copy {
+        font-size: 16px;
+        line-height: 21px;
+        margin-top: 15px;
+    }
+    }
+/*  two column section css - end */

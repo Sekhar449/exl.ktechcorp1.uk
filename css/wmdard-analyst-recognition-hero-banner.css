@@ -1,0 +1,321 @@
+:root {
+  --recognition-orange: #fb4e0b;
+  --recognition-white: #fff;
+  --recognition-muted: #b8c5cd;
+}
+
+.recognition-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 60px 68px 60px;
+  background: #001632;
+  color: var(--recognition-white);
+  letter-spacing: 0;
+}
+
+.recognition-hero-background {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.recognition-hero-background picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.recognition-hero-background img {
+  position: absolute;
+  top: -8.84%;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: 118.41%;
+  object-fit: cover;
+}
+
+.recognition-hero-background::after,
+.recognition-hero::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(89.06deg, rgba(0, 11, 26, 0.85) 52.018%, rgba(0, 17, 40, 0) 114.49%);
+  content: "";
+}
+
+.recognition-hero-container {
+  max-width: 1312px;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.recognition-hero-breadcrumb {
+  margin-bottom: 32px;
+  color: #abafb4;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 21px;
+}
+
+.recognition-hero-breadcrumb ol {
+  gap: 8px;
+}
+
+.recognition-hero-breadcrumb li {
+  gap: 4px;
+}
+
+.recognition-hero-breadcrumb a {
+  color: inherit;
+}
+
+.recognition-hero-breadcrumb a:hover,
+.recognition-hero-breadcrumb a:focus-visible {
+  color: var(--recognition-white);
+  text-decoration: underline;
+}
+
+.recognition-hero-breadcrumb [aria-current="page"] {
+  color: var(--recognition-white);
+  font-weight: 400;
+}
+
+.recognition-hero-copy {
+  max-width: 900px;
+}
+
+.recognition-hero-copy::before {
+  display: block;
+  width: 126px;
+  height: 5px;
+  margin-bottom: 48px;
+  background: linear-gradient(90deg, #f74d0c, #ffa82b);
+  content: "";
+}
+
+.recognition-hero-title {
+  margin: 0 0 24px;
+  color: var(--recognition-white);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 52px;
+  text-transform: uppercase;
+}
+
+.recognition-hero-title span {
+  color: var(--recognition-orange);
+}
+
+.recognition-hero-description {
+  margin: 0;
+  color: var(--recognition-muted);
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 28px;
+}
+
+.recognition-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  margin-top: 20px;
+  padding: 0 20px;
+  border: 1.131px solid var(--recognition-orange);
+  border-radius: 40px;
+  background: linear-gradient(84.23deg, #f74d0c 1.0972%, #ffa82b 212.29%);
+  color: var(--recognition-white);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.recognition-hero-cta:hover,
+.recognition-hero-cta:focus-visible {
+  color: var(--recognition-white);
+  filter: brightness(1.12);
+}
+
+.recognition-hero-cta:focus-visible {
+  outline: 2px solid var(--recognition-white);
+  outline-offset: 4px;
+}
+
+.recognition-hero-categories {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 12px;
+  margin-top: 28px;
+}
+
+.recognition-hero-category {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 100px;
+  padding: 24px;
+  border: 0.12px solid #898989;
+  border-radius: 14px;
+  background: linear-gradient(8.15deg, rgba(0, 22, 50, 0.2) 0.23775%, rgba(37, 72, 118, 0.2) 70.098%, rgba(124, 137, 154, 0.2) 116.2%);
+}
+
+.recognition-hero-category > img {
+  flex: 0 0 auto;
+}
+
+.recognition-hero-category-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  font-weight: 500;
+}
+
+.recognition-hero-category--report .recognition-hero-category-copy {
+  gap: 4px;
+}
+
+.recognition-hero-category-label {
+  margin: 0;
+  color: #64768c;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.recognition-hero-category h2 {
+  margin: 0;
+  color: var(--recognition-white);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+#recognition-report {
+  scroll-margin-top: 100px;
+}
+
+/* newsletter component css Start */
+.newsletter-component-award {
+  border-radius: 20px;
+  margin-top: 96px;
+  position: relative;
+  background-size: cover;
+}
+
+.newsletter-component-award li.hs-form-booleancheckbox label {
+  display: flex !important;
+  align-items: center;
+}
+
+.newsletter-component-award li.hs-form-booleancheckbox label input {
+  margin-top: -1px;
+}
+ 
+.newsletter-component-award li.hs-form-booleancheckbox label input + span {
+  margin-top: 0 !important;
+}
+ 
+
+.newsletter-component-award::before {
+    content: '';
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, #F74D0C 0%, #FFA82B 100%);
+    top: -75px;
+    position: relative;
+    display: block;
+}
+/* newsletter component css Ends */
+
+@media (min-width: 1400px) {
+  .recognition-hero-category--focus {
+    padding-right: 10px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+  .recognition-hero-category {
+    padding: 20px 16px;
+  }
+
+  .recognition-hero-category h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .recognition-hero {
+    padding: 32px 20px 44px;
+  }
+
+  .recognition-hero-background {
+    inset: auto;
+    top: 0;
+    left: calc(50% - 881.5px);
+    width: 1583px;
+    height: 891px;
+  }
+
+  .recognition-hero-background::after {
+    background: linear-gradient(89.24deg, rgba(0, 11, 26, 0.94) 52.018%, rgba(0, 17, 40, 0) 114.49%);
+  }
+
+  .recognition-hero-copy::before {
+    width: 68px;
+    height: 2px;
+    margin-bottom: 32px;
+  }
+
+  .recognition-hero-title {
+    margin-bottom: 12px;
+    font-size: 44px;
+    line-height: 36px;
+  }
+
+  .recognition-hero-description {
+    color: var(--recognition-white);
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .recognition-hero-cta {
+    min-height: 32px;
+    margin-top: 32px;
+    font-size: 12px;
+  }
+
+  .recognition-hero-categories {
+    --bs-gutter-x: 9px;
+    margin-top: 20px;
+  }
+
+  .recognition-hero-category {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    min-height: 146px;
+    padding: 20px 18px;
+    background: linear-gradient(20.68deg, rgba(0, 22, 50, 0.2) 0.23775%, rgba(37, 72, 118, 0.2) 70.098%, rgba(124, 137, 154, 0.2) 116.2%);
+  }
+
+  .recognition-hero-category h2 {
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .newsletter-component-award::before {
+    top: -54px;
+  }
+
+  .newsletter-component-award { 
+    margin-top: 64px;
+  }
+}
